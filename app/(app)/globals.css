@@ -1,0 +1,380 @@
+/* Import Google Fonts - already preloaded in HTML */
+/* @import url removed to prevent render blocking */
+
+/* ============================================
+   REDESIGN — design tokens, base & keyframes
+   ============================================ */
+:root {
+  --ds-olive: #424633;
+  --ds-olive-deep: #2e3126;
+  --ds-ink: #23261c;
+  --ds-orange: #ff6b00;
+  --ds-beige: #f4efea;
+  --ds-cream: #f4f8f5;
+  --ds-text: #2d3d36;
+  --ds-muted: #5a6358;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+::selection {
+  background: #ff6b00;
+  color: #fff;
+}
+
+@keyframes dsFloat1 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(38px,-30px)} }
+@keyframes dsFloat2 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-32px,26px)} }
+@keyframes dsFloat3 { 0%,100%{transform:translate(0,0) rotate(0deg)} 50%{transform:translate(0,-14px) rotate(3deg)} }
+@keyframes dsDrift { from{background-position:0 0} to{background-position:36px 36px} }
+@keyframes dsBlink { 0%,49%{opacity:1} 50%,100%{opacity:0} }
+@keyframes dsScroll { 0%{transform:translateY(-110%)} 100%{transform:translateY(240%)} }
+@keyframes dsMarquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+/* CSS Variables - Jouw Huisstijl */
+:root {
+  /* Primaire Kleuren */
+  --color-primary: #424633;
+  --color-accent: #ff6b00;
+  --color-beige: #f4efea;
+
+  /* Neutrale Kleuren */
+  --color-text: #2d3d36;
+  --color-white: #f4f8f5;
+  --color-light-gray: #e5f0ea;
+
+  /* Typografie - next/font/google injects these as CSS variables via className */
+  /* Fallback values for when the font vars aren't loaded yet */
+  --font-heading-fallback: "Poppins", sans-serif;
+  --font-body-fallback: "Inter", sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 6rem;
+
+  /* Transitions */
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --sidebar-width: 320px;
+
+  /* Performance: use will-change sparingly */
+  --transform-gpu: transform;
+}
+
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto;
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+/* Lenis smooth scroll — required when Lenis attaches to .main-content */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-body), var(--font-body-fallback);
+  color: var(--color-text);
+  background-color: #f4efea;
+  line-height: 1.6;
+  overflow-x: hidden;
+  max-width: 100vw;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* App Container */
+.App {
+  display: flex;
+  min-height: 100vh;
+  overflow: hidden;
+  /* 👈 NIEUW - Voorkom body scroll */
+}
+
+/* Main Content Area — full-width (sidebar verwijderd) */
+.main-content {
+  margin-left: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  background: #f4efea;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* 👇 NIEUW - Zorg dat footer onderaan blijft */
+.main-content> :first-child {
+  flex: 1;
+}
+
+.main-content>footer {
+  margin-top: auto;
+}
+
+/* Mobile: full width (nav schuift erboven) */
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+    width: 100%;
+    min-height: 100vh;
+  }
+}
+
+/* Prefer reduced motion: globally tame animations if user/system requests */
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), var(--font-heading-fallback);
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 2.5rem);
+}
+
+h3 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+/* Buttons */
+.btn-primary {
+  background: var(--color-accent);
+  color: #ffffff;
+  /* Pure wit voor betere contrast */
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  font-family: var(--font-heading);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: var(--transition);
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(255, 107, 0, 0.3);
+  will-change: transform;
+  /* Hint for GPU acceleration */
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  background: #ff8533;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(255, 107, 0, 0.4);
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--color-primary);
+  padding: 1rem 2rem;
+  border: 2px solid var(--color-primary);
+  border-radius: 12px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  font-family: var(--font-heading);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: var(--transition);
+  text-decoration: none;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus-visible {
+  background: var(--color-primary);
+  color: #ffffff;
+  /* Pure wit voor hover */
+  transform: translateY(-2px);
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Focus states voor toetsenbordnavigatie */
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* Links */
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+a:hover {
+  color: #ff8533;
+}
+
+/* Responsive Typography */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+}
+
+.page-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+@media (max-width: 768px) {
+  .page-container {
+    padding: 0 1rem;
+  }
+}
+
+/* ============================================
+   PERFORMANCE OPTIMIZATIONS - MOBILE
+   ============================================ */
+
+/* 
+ * NOTE: Previous GPU acceleration rules removed because they break position:fixed
+ * The transform: translateZ(0) on all elements creates new stacking contexts
+ * that prevent fixed positioning from working correctly.
+ */
+
+/* 👇 NIEUW - Global CLS prevention */
+img,
+video,
+iframe {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 👇 AANGEPAST - Betere image defaults */
+img {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
+
+/* Force aspect ratio voor alle images */
+img[width][height] {
+  height: auto;
+  aspect-ratio: attr(width) / attr(height);
+}
+
+/* Hero logo fixed aspect ratio - GLOBAL */
+.hero-logo-container {
+  width: 220px;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  contain: layout style;
+  position: relative;
+}
+
+.hero-logo-main {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  content-visibility: auto;
+}
+
+/* Font loading optimalisatie - voorkom FOUT */
+body {
+  font-display: swap;
+}
+
+/* Disable non-composited animations op mobiel */
+@media (max-width: 768px) {
+  .gradient-orb {
+    animation: none !important;
+    opacity: 0.3;
+    will-change: auto;
+    transform: translateZ(0);
+  }
+
+  /* Remove transform animations on mobile */
+  .feature-card:hover,
+  .service-card-new:hover,
+  .portfolio-card:hover {
+    transform: none !important;
+  }
+
+  /* Logo kleiner op mobiel */
+  .hero-logo-container {
+    width: 150px;
+    height: 150px;
+  }
+
+  /* 👇 NIEUW - Disable logo hover op mobiel */
+  .hero-logo-container:hover .hero-logo-main {
+    transform: none !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-logo-container {
+    width: 120px;
+    height: 120px;
+  }
+}
