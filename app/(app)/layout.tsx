@@ -1,41 +1,19 @@
 import type { Metadata } from "next";
-import { Inter, Poppins } from "next/font/google";
-import { getPayload } from "payload";
-import configPromise from "@payload-config";
+import { Inter, Poppins, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-import SiteHeader from "@/components/SiteHeader";
-import Footer from "@/components/Footer";
+import SiteChrome from "@/components/site/SiteChrome";
+import SiteFooter from "@/components/site/SiteFooter";
 import CookieBanner from "@/components/CookieBanner";
 import ScrollToTop from "@/components/ScrollToTop";
 import SmoothScrollProvider from "@/components/animations/SmoothScrollProvider";
+import ScrollFX from "@/components/animations/ScrollFX";
 import {
   jsonLdScript,
   organizationJsonLd,
   websiteJsonLd,
 } from "@/lib/seo/jsonLd";
-import type { NavCounts } from "@/lib/site/nav";
 
-// Counts max 1x per uur opnieuw ophalen (geen query per pageview)
 export const revalidate = 3600;
-
-async function getNavCounts(): Promise<NavCounts> {
-  try {
-    const payload = await getPayload({ config: configPromise });
-    const [portfolio, blog] = await Promise.all([
-      payload
-        .count({ collection: "projects" })
-        .then((r) => r.totalDocs)
-        .catch(() => null),
-      payload
-        .count({ collection: "posts", where: { status: { equals: "published" } } })
-        .then((r) => r.totalDocs)
-        .catch(() => null),
-    ]);
-    return { portfolio, blog };
-  } catch {
-    return { portfolio: null, blog: null };
-  }
-}
 
 const inter = Inter({
   subsets: ["latin"],
@@ -46,10 +24,17 @@ const inter = Inter({
 
 const poppins = Poppins({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "500", "600", "700", "800"],
   display: "swap",
   preload: true,
   variable: "--font-heading",
+});
+
+const jetbrains = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  display: "swap",
+  variable: "--font-mono",
 });
 
 export const metadata: Metadata = {
@@ -97,15 +82,14 @@ export const metadata: Metadata = {
   },
 };
 
-export default async function RootLayout({
+export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const counts = await getNavCounts();
   return (
     <html lang="nl">
-      <body className={`${inter.variable} ${poppins.variable}`}>
+      <body className={`${inter.variable} ${poppins.variable} ${jetbrains.variable}`}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={jsonLdScript(organizationJsonLd())}
@@ -115,10 +99,11 @@ export default async function RootLayout({
           dangerouslySetInnerHTML={jsonLdScript(websiteJsonLd())}
         />
         <ScrollToTop />
-        <SiteHeader counts={counts} />
+        <SiteChrome />
+        <ScrollFX />
         <SmoothScrollProvider>
           <div className="content-wrapper">{children}</div>
-          <Footer />
+          <SiteFooter />
         </SmoothScrollProvider>
         <CookieBanner />
       </body>
