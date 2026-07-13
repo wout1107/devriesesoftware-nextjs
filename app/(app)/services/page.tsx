@@ -5,19 +5,20 @@ import "../home.css";
 import "../sub.css";
 
 export const metadata: Metadata = {
-  title: "Diensten — websites, webshops, apps & software op maat | Devriese Software",
+  title: "Diensten — websites, webshops, apps, Odoo & software op maat | Devriese Software",
   description:
-    "Eén partner voor je volledige digitale aanwezigheid: websites, webshops, mobile apps, web applicaties, onderhoud en digitaal advies. Van idee tot live.",
+    "Eén partner voor je volledige digitale aanwezigheid: websites, webshops, mobile apps, web applicaties, Odoo development, onderhoud en digitaal advies. Van idee tot live.",
   alternates: { canonical: "https://devriesesoftware.be/services" },
 };
 
 const SERVICES = [
   { n: "01", t: "Websites", p: "Professionele websites die je bedrijf online laten stralen — snel, vindbaar en eenvoudig te beheren.", f: ["Responsive op elk toestel", "Vindbaar in Google (SEO)", "Razendsnelle laadtijden", "Eenvoudig te onderhouden"] },
   { n: "02", t: "Webshops", p: "Online verkopen? Wij bouwen een webshop die converteert — met betaling, productbeheer en automatische facturen.", f: ["Volledig betaalsysteem", "Productbeheer", "Automatische facturen", "Mobiel-vriendelijk"] },
-  { n: "03", t: "Mobile apps", p: "Apps voor iPhone en Android die je klanten elke dag gebruiken — met push, offline gebruik en publicatie in de stores.", f: ["iOS & Android", "Push notificaties", "Offline functionaliteit", "App Store publicatie"] },
-  { n: "04", t: "Web applicaties", p: "Maatwerk systemen die je bedrijfsprocessen automatiseren — met gebruikersbeheer, rapportages en koppelingen.", f: ["Procesautomatisering", "Gebruikersbeheer", "Rapportages & analytics", "API-koppelingen"] },
-  { n: "05", t: "Onderhoud & support", p: "Zorgeloos digitaal: wij houden alles up-to-date, veilig en snel — met monitoring, backups en support wanneer je het nodig hebt.", f: ["Updates & beveiliging", "Backups", "Performance monitoring", "Technische support"] },
-  { n: "06", t: "Digitaal advies", p: "Niet zeker wat je nodig hebt? Wij denken mee — van haalbaarheid en strategie tot een concrete roadmap.", f: ["Gratis adviesgesprek", "Haalbaarheidsstudie", "Strategisch plan", "Implementatie-roadmap"] },
+  { n: "03", t: "Odoo development", p: "Odoo ERP dat werkt zoals jouw bedrijf werkt — van implementatie en configuratie tot maatwerk modules en integraties.", f: ["Implementatie & configuratie", "Maatwerk modules (Python & OWL)", "API-koppelingen & migraties", "Opleiding & support"] },
+  { n: "04", t: "Mobile apps", p: "Apps voor iPhone en Android die je klanten elke dag gebruiken — met push, offline gebruik en publicatie in de stores.", f: ["iOS & Android", "Push notificaties", "Offline functionaliteit", "App Store publicatie"] },
+  { n: "05", t: "Web applicaties", p: "Maatwerk systemen die je bedrijfsprocessen automatiseren — met gebruikersbeheer, rapportages en koppelingen.", f: ["Procesautomatisering", "Gebruikersbeheer", "Rapportages & analytics", "API-koppelingen"] },
+  { n: "06", t: "Onderhoud & support", p: "Zorgeloos digitaal: wij houden alles up-to-date, veilig en snel — met monitoring, backups en support wanneer je het nodig hebt.", f: ["Updates & beveiliging", "Backups", "Performance monitoring", "Technische support"] },
+  { n: "07", t: "Digitaal advies", p: "Niet zeker wat je nodig hebt? Wij denken mee — van haalbaarheid en strategie tot een concrete roadmap.", f: ["Gratis adviesgesprek", "Haalbaarheidsstudie", "Strategisch plan", "Implementatie-roadmap"] },
 ];
 
 const PROCESS = [

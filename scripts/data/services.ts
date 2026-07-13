@@ -79,11 +79,45 @@ export const services: ServiceData[] = [
         ],
     },
     {
+        slug: 'odoo-development',
+        name: 'Odoo development',
+        shortLabel: 'Odoo development',
+        icon: 'Boxes',
+        order: 5,
+        shortDescription:
+            'Maatwerk Odoo-modules, integraties en aanpassingen door een gecertificeerd Odoo developer.',
+        longDescription:
+            'Odoo is krachtig, maar pas écht waardevol als het exact aansluit op uw bedrijfsprocessen. Wij ontwikkelen maatwerk modules, passen bestaande flows aan en koppelen Odoo aan uw webshop, website of externe systemen via de API. Python en OWL, netjes upgrade-proof gebouwd.',
+        features: [
+            { title: 'Maatwerk modules', description: 'Exact op uw proces afgestemd', icon: 'Puzzle' },
+            { title: 'API-integraties', description: 'Koppel webshop, boekhouding & meer', icon: 'Plug' },
+            { title: 'Upgrade-proof', description: 'Nette code, klaar voor nieuwe versies', icon: 'ShieldCheck' },
+            { title: 'Python & OWL', description: 'Backend én frontend expertise', icon: 'Code' },
+        ],
+    },
+    {
+        slug: 'odoo-implementatie',
+        name: 'Odoo implementatie',
+        shortLabel: 'Odoo implementatie',
+        icon: 'Workflow',
+        order: 6,
+        shortDescription:
+            'Odoo ERP invoeren zonder kopzorgen: analyse, configuratie, datamigratie en opleiding.',
+        longDescription:
+            'Van CRM en verkoop tot voorraad, facturatie en boekhouding: wij implementeren Odoo stap voor stap in uw KMO. We analyseren uw processen, configureren de juiste modules, migreren uw data en leiden uw team op. Zo start u met een ERP dat vanaf dag één werkt.',
+        features: [
+            { title: 'Procesanalyse', description: 'Eerst begrijpen, dan bouwen', icon: 'Search' },
+            { title: 'Datamigratie', description: 'Klanten, producten & historiek mee', icon: 'Database' },
+            { title: 'Opleiding', description: 'Uw team zelfstandig aan de slag', icon: 'GraduationCap' },
+            { title: 'Support', description: 'Ook na go-live bereikbaar', icon: 'LifeBuoy' },
+        ],
+    },
+    {
         slug: 'seo-optimalisatie',
         name: 'SEO optimalisatie',
         shortLabel: 'SEO',
         icon: 'Search',
-        order: 6,
+        order: 7,
         shortDescription:
             'Technische en lokale SEO zodat uw bedrijf bovenaan staat in Google voor relevante zoektermen.',
         longDescription:
@@ -100,7 +134,7 @@ export const services: ServiceData[] = [
         name: 'Webdesign bureau',
         shortLabel: 'Webdesign',
         icon: 'Palette',
-        order: 7,
+        order: 8,
         shortDescription:
             'UX/UI design dat conversie verhoogt en uw merkidentiteit versterkt.',
         longDescription:
@@ -117,7 +151,7 @@ export const services: ServiceData[] = [
         name: 'Software op maat',
         shortLabel: 'Software op maat',
         icon: 'Code',
-        order: 8,
+        order: 9,
         shortDescription:
             'Bespoke software-oplossingen voor unieke bedrijfsprocessen die geen standaard pakket aankan.',
         longDescription:
@@ -134,7 +168,7 @@ export const services: ServiceData[] = [
         name: 'Online boekingssysteem',
         shortLabel: 'Boekingssysteem',
         icon: 'Calendar',
-        order: 9,
+        order: 10,
         shortDescription:
             'Boekingsmodules op maat voor kappers, therapeuten, B&B\'s en consultants — 24/7 reserveren.',
         longDescription:
@@ -151,7 +185,7 @@ export const services: ServiceData[] = [
         name: 'Website onderhoud',
         shortLabel: 'Onderhoud',
         icon: 'Wrench',
-        order: 10,
+        order: 11,
         shortDescription:
             'Maandelijkse onderhoudscontracten: updates, beveiliging, backups en performance-monitoring.',
         longDescription:

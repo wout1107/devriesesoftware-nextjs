@@ -647,4 +647,136 @@ Communicatie is direct: bij urgente issues bellen we u, niet email. Bij niet-urg
             'Vraag een gratis website-audit aan.',
         ],
     },
+
+    'odoo-development': {
+        metaTitles: [
+            'Odoo developer in {city} | Devriese Software',
+            'Odoo development voor bedrijven in {city}',
+            '{city}: Odoo maatwerk & modules | Devriese',
+            'Odoo module laten ontwikkelen in {city}',
+        ],
+        metaDescriptions: [
+            'Odoo developer in {city} nodig? Maatwerk modules, API-integraties en aanpassingen in Python & OWL. Upgrade-proof gebouwd, lokaal contact.',
+            'Odoo development voor KMO\'s in {city}: maatwerk modules, koppelingen met webshop en boekhouding, rapporten op maat. Vrijblijvend gesprek.',
+            'Uw Odoo laten aansluiten op hoe uw bedrijf in {city} écht werkt? Wij ontwikkelen nette, upgrade-proof Odoo-maatwerk. Eerlijke prijzen.',
+        ],
+        h1s: [
+            'Odoo development in {city}',
+            'Odoo developer voor uw bedrijf in {city}',
+            'Odoo maatwerk & modules in {city}',
+        ],
+        intros: [
+            `Odoo is een krachtig ERP-pakket, maar out-of-the-box sluit het zelden perfect aan op hoe uw bedrijf in {city} werkt. Daar komt maatwerk om de hoek kijken: een extra veld hier, een aangepaste workflow daar, een koppeling met uw webshop of boekhoudpakket. Wij ontwikkelen Odoo-maatwerk dat exact doet wat uw processen vragen — netjes gebouwd, zodat toekomstige Odoo-upgrades geen nachtmerrie worden.`,
+            `Werkt uw bedrijf in {city} al met Odoo, maar botst u op de grenzen van de standaardmodules? Of overweegt u Odoo en wilt u weten wat er mogelijk is met maatwerk? Als Odoo developer bouwen wij custom modules, automatiseringen en integraties in Python en OWL. Van een klein rapport op maat tot een volledige module voor uw specifieke sector — pragmatisch en zonder over-engineering.`,
+            `Voor KMO's in {city} en de rest van {province} is Odoo vaak de slimste ERP-keuze: open source, modulair en betaalbaar. Maar de echte kracht zit in wat je erbovenop bouwt. Vanuit Kanegem (op {distance} km van {city}) ontwikkelen wij Odoo-maatwerk dat uw team tijd bespaart: minder manueel werk, minder fouten, meer overzicht.`,
+        ],
+        expertise: [
+            `Odoo-maatwerk ontwikkelen we in Python (backend) en OWL, het moderne JavaScript-framework van Odoo (frontend). We bouwen custom modules volgens de officiële Odoo-richtlijnen: eigen models, views, wizards, security-regels en geautomatiseerde acties. Alles in een aparte module, nooit rechtstreeks in de core — zo blijft uw Odoo upgradebaar naar nieuwe versies.
+
+Integraties zijn een specialiteit: we koppelen Odoo via de API aan webshops, betaalproviders, planningstools, e-mailmarketing of uw bestaande website. Voor bedrijven in {city} betekent dat: orders die automatisch binnenlopen, voorraad die synchroniseert en facturen die zichzelf aanmaken.
+
+We documenteren elke module en zetten de code op Git. Mocht u later met een andere Odoo-partner werken, dan kan die zonder herwerk verder. Geen vendor-lock-in — de code is uw eigendom.`,
+            `Onze aanpak start altijd bij het proces, niet bij de code. We kijken eerst of standaard Odoo of een bestaande community-module uw vraag oplost — dat is goedkoper en beter onderhoudbaar dan maatwerk. Pas als dat niet volstaat, bouwen we zelf. Die eerlijkheid bespaart klanten in {city} regelmatig duizenden euro's.
+
+Typische maatwerk-projecten: aangepaste offerteflows, sectorspecifieke velden en rapporten, automatische documentgeneratie, portalen voor klanten of leveranciers, en koppelingen met machines of externe software. Telkens gebouwd met het oog op de eindgebruiker: uw team moet er vlot mee kunnen werken.
+
+Voor bedrijven in {province} werken we met korte iteraties: elke week of twee weken ziet u werkende functionaliteit in een testomgeving. Zo stuurt u bij voor er kosten gemaakt worden aan de verkeerde oplossing.`,
+            `Odoo evolueert snel: elke versie brengt nieuwe features en breaking changes. Slecht gebouwd maatwerk breekt bij elke upgrade — en dat wordt duur. Daarom bouwen wij volgens de regels van de kunst: nette inheritance in plaats van core-aanpassingen, geautomatiseerde tests waar het telt, en duidelijke changelogs per module.
+
+Voor klanten in {city} verzorgen we ook de volledige technische kant: Odoo.sh, on-premise of een eigen cloudserver, staging-omgevingen voor veilige testen, en monitoring van de productie-omgeving. U hoeft zelf geen technisch profiel in huis te hebben.
+
+Bestaand maatwerk van een vorige partner? We doen een code-audit, lijsten de risico's op en nemen het onderhoud over. Ook upgrades van oudere Odoo-versies (bijvoorbeeld 14 of 15 naar de nieuwste versie) begeleiden we van analyse tot livegang.`,
+        ],
+        faqs: [
+            { q: 'Wat kost Odoo-maatwerk in {city}?', a: 'Een klein maatwerk (extra velden, aangepast rapport) start rond €500 à €1.500. Een volledige custom module ligt tussen €2.000 en €8.000, afhankelijk van de complexiteit. Na een analyse krijgt u altijd een vaste offerte, geen open rekening.' },
+            { q: 'Bouwen jullie ook koppelingen met andere software?', a: 'Ja, integraties zijn onze specialiteit. Via de Odoo API koppelen we webshops, betaalproviders, boekhoudsoftware, planningstools en eigen websites. Ook EDI-verkeer en koppelingen met machines of scanners zijn mogelijk.' },
+            { q: 'Blijft mijn Odoo upgradebaar met maatwerk?', a: 'Ja, op voorwaarde dat het maatwerk correct gebouwd is: in aparte modules met nette inheritance, nooit rechtstreeks in de Odoo-core. Zo bouwen wij standaard. Bij elke Odoo-upgrade migreren we de maatwerk-modules mee.' },
+            { q: 'Kunnen jullie maatwerk van een andere partner overnemen?', a: 'Absoluut. We starten met een code-audit: wat is er gebouwd, hoe is de kwaliteit, waar zitten risico\'s? Daarna nemen we het onderhoud over en verbeteren we stap voor stap waar nodig.' },
+            { q: 'Werken jullie met Odoo Community of Enterprise?', a: 'Beide. Odoo Community is gratis en volstaat voor veel KMO\'s; Enterprise biedt extra modules en Odoo.sh-hosting. We adviseren eerlijk welke editie bij uw situatie in {city} past — en migreren desnoods later.' },
+            { q: 'Hoe lang duurt de ontwikkeling van een custom module?', a: 'Een kleine aanpassing staat er vaak binnen een week. Een volwaardige module duurt gemiddeld 3 tot 6 weken, inclusief testen op een staging-omgeving en oplevering met documentatie. U ziet tussentijds werkende versies.' },
+            { q: 'Komen jullie langs in {city} voor een analyse?', a: 'Graag zelfs. Vanuit Kanegem is {city} maar {distance} km rijden. Een procesanalyse doen we het liefst bij u op de werkvloer: zo zien we hoe uw team écht werkt en waar Odoo tijd kan besparen.' },
+            { q: 'Doen jullie ook Odoo-upgrades naar een nieuwe versie?', a: 'Ja. We analyseren uw huidige omgeving en maatwerk, testen de migratie eerst volledig op een kopie, en plannen de livegang op een rustig moment. Uw data en maatwerk gaan gecontroleerd mee naar de nieuwe versie.' },
+        ],
+        processSteps: [
+            { title: 'Procesanalyse', description: 'We brengen uw workflows in kaart en bepalen wat standaard Odoo oplost en waar maatwerk nodig is.' },
+            { title: 'Technisch ontwerp', description: 'U krijgt een concreet voorstel met scope, vaste prijs en timing voor we één regel code schrijven.' },
+            { title: 'Ontwikkeling & testen', description: 'We bouwen in korte iteraties op een testomgeving zodat u tussentijds feedback geeft.' },
+            { title: 'Livegang & support', description: 'Gecontroleerde deploy naar productie, opleiding van uw team en support na oplevering.' },
+        ],
+        testimonials: [
+            { quote: 'Onze offerteflow in Odoo sloot eindelijk aan op hoe wij echt werken. Wat vroeger een halfuur klikken was, is nu twee minuten. Sterk werk.', author: 'Zaakvoerder KMO uit {city}' },
+            { quote: 'Eerlijk advies: eerst gekeken wat standaard Odoo al kon voor er maatwerk werd voorgesteld. Dat vertrouwen maakte het verschil.', author: 'Operations manager, {city}' },
+        ],
+        ctas: [
+            'Odoo laten werken zoals uw bedrijf in {city} werkt?',
+            'Plan een vrijblijvende Odoo-analyse.',
+            'Vraag een offerte aan voor uw Odoo-maatwerk.',
+        ],
+    },
+
+    'odoo-implementatie': {
+        metaTitles: [
+            'Odoo implementatie in {city} | Devriese Software',
+            'Odoo ERP invoeren in {city} — Devriese Software',
+            '{city}: Odoo implementatie voor KMO\'s | Devriese',
+            'Odoo partner voor bedrijven in {city}',
+        ],
+        metaDescriptions: [
+            'Odoo implementeren in {city}? Van procesanalyse en configuratie tot datamigratie en opleiding. Eén lokale partner voor uw hele ERP-traject.',
+            'Odoo ERP voor uw KMO in {city}: CRM, verkoop, voorraad, facturatie en boekhouding in één systeem. Stapsgewijze invoering, vaste prijzen.',
+            'Klaar met losse Excels in {city}? Wij voeren Odoo stap voor stap in: analyse, configuratie, migratie en training. Vrijblijvend gesprek.',
+        ],
+        h1s: [
+            'Odoo implementatie in {city}',
+            'Odoo ERP invoeren in uw bedrijf in {city}',
+            'Odoo partner voor KMO\'s in {city}',
+        ],
+        intros: [
+            `Groeit uw bedrijf in {city}, maar groeit uw administratie niet mee? Losse Excels, dubbel ingevoerde data en offertes die via drie programma's passeren: het kost tijd en geld. Odoo brengt CRM, verkoop, voorraad, facturatie en boekhouding samen in één systeem. Wij begeleiden de volledige implementatie — van eerste analyse tot de dag dat uw team er zelfstandig mee werkt.`,
+            `Een ERP invoeren is geen software-project maar een verander-traject. De techniek is het makkelijke deel; de juiste processen kiezen en uw team meekrijgen is waar het spel gespeeld wordt. Voor KMO's in {city} en omgeving pakken wij Odoo-implementaties daarom stapsgewijs aan: eerst de modules die het meest opleveren, daarna gecontroleerd uitbreiden. Geen big bang, wel snel resultaat.`,
+            `Voor ondernemers in {city} is Odoo vaak de eerste kennismaking met een echt ERP: betaalbaar, modulair en zonder licentiekosten per functie-blok zoals bij de grote pakketten. Vanuit Kanegem (op {distance} km van {city}) implementeren wij Odoo bij KMO's in heel {province}: pragmatisch geconfigureerd, met uw data netjes gemigreerd en uw team degelijk opgeleid.`,
+        ],
+        expertise: [
+            `Elke implementatie start met een procesanalyse op de werkvloer. We interviewen de mensen die er dagelijks mee moeten werken — van verkoop tot magazijn — en brengen in kaart welke Odoo-modules waarde toevoegen en welke u (nog) niet nodig heeft. Het resultaat is een implementatieplan met duidelijke fases, timing en vaste prijzen.
+
+Daarna configureren we Odoo op maat van uw werking in {city}: verkoopflows, BTW-instellingen volgens Belgische regels, documentlay-outs in uw huisstijl, gebruikersrechten en goedkeuringsflows. Configuratie boven maatwerk: hoe dichter bij standaard Odoo, hoe goedkoper in onderhoud.
+
+Datamigratie doen we gecontroleerd: klanten, leveranciers, producten, openstaande facturen en historiek verhuizen we uit uw oude systeem of Excels, met validatierondes zodat er niets verloren gaat.`,
+            `Wij geloven in gefaseerde implementaties. Fase één is meestal CRM, verkoop en facturatie — daar zit voor de meeste KMO's in {province} de snelste winst. Daarna volgen voorraad, aankoop, project of boekhouding, telkens pas wanneer de vorige fase goed draait. Zo blijft de verandering behapbaar voor uw team.
+
+Opleiding is inbegrepen, niet optioneel. We trainen per rol: de verkoper leert offertes en orders, de boekhouder leert facturatie en rapportering, de zaakvoerder leert dashboards lezen. Praktisch, met uw eigen data, niet met demo-schermen.
+
+Na de livegang blijven we aan boord: de eerste weken met korte opvolgmomenten, daarna met een supportcontract op uw maat. Vragen worden beantwoord door de persoon die uw implementatie deed — niet door een helpdesk die uw dossier niet kent.`,
+            `De keuze tussen Odoo Community en Enterprise, en tussen Odoo.sh, on-premise of een eigen cloudserver, maken we samen op basis van uw budget en noden — niet op basis van wat voor ons het meest oplevert. Voor veel KMO's in {city} volstaat een slim geconfigureerde omgeving zonder dure extra's.
+
+Wij zijn developer én implementator. Dat verschil merkt u wanneer een standaardflow nét niet past: waar een pure consultant vastloopt, bouwen wij het ontbrekende stuk zelf in Python. Zo krijgt u nooit "dat kan niet in Odoo" te horen, maar een eerlijke inschatting van wat het kost.
+
+Rapportering zetten we vanaf dag één goed: dashboards per rol, automatische maandrapporten en de cijfers waar u écht op stuurt. Een ERP is maar zo waardevol als de inzichten die u eruit haalt.`,
+        ],
+        faqs: [
+            { q: 'Wat kost een Odoo-implementatie in {city}?', a: 'Een basisimplementatie (CRM, verkoop, facturatie) voor een kleine KMO start rond €3.500. Uitgebreide trajecten met voorraad, boekhouding en datamigratie liggen tussen €7.500 en €20.000. Altijd in fases met vaste prijzen per fase.' },
+            { q: 'Hoe lang duurt het om Odoo in te voeren?', a: 'Een eerste fase (CRM en facturatie) staat gemiddeld in 4 tot 8 weken live. Een volledig traject met meerdere modules loopt over 3 tot 6 maanden, bewust gefaseerd zodat uw team elke stap goed verteert.' },
+            { q: 'Kiezen we best Odoo Community of Enterprise?', a: 'Community is gratis en dekt de basisbehoeften van veel KMO\'s. Enterprise voegt o.a. boekhouding, planning en Odoo.sh-hosting toe. We rekenen beide scenario\'s voor u door zodat u op cijfers beslist, niet op buikgevoel.' },
+            { q: 'Gaat onze bestaande data mee naar Odoo?', a: 'Ja. Klanten, leveranciers, producten, prijslijsten, openstaande facturen en historiek migreren we uit uw huidige pakket of Excels. Met testmigraties en validatierondes vooraf, zodat de livegang zonder verrassingen verloopt.' },
+            { q: 'Kunnen jullie ook onze boekhouding in Odoo opzetten?', a: 'Ja, inclusief Belgisch rekeningstelsel, BTW-aangiftes, CODA-import en facturatie volgens de wettelijke vereisten. We stemmen af met uw boekhouder zodat die rechtstreeks in Odoo kan werken of vlot exports krijgt.' },
+            { q: 'Wat als Odoo niet past bij één van onze processen?', a: 'Dan zijn er drie opties: het proces licht aanpassen aan de Odoo-standaard, een bestaande module toevoegen, of gericht maatwerk bouwen. Omdat we zelf Odoo-developers zijn, kunnen we alle drie — en adviseren we wat het beste rendeert.' },
+            { q: 'Geven jullie opleiding aan ons team in {city}?', a: 'Ja, opleiding per rol is standaard onderdeel van elke implementatie: verkoop, administratie, magazijn en management krijgen elk een gerichte training met uw eigen data. Bij u op kantoor in {city} of online.' },
+            { q: 'Wat gebeurt er na de livegang?', a: 'De eerste weken volgen we kort op met vaste contactmomenten. Daarna kiest u een supportformule: van pay-per-use tot een maandcontract met gegarandeerde reactietijden. U spreekt altijd rechtstreeks met wie uw systeem kent.' },
+        ],
+        processSteps: [
+            { title: 'Procesanalyse', description: 'We brengen uw huidige werking in kaart en bepalen samen welke Odoo-modules waarde opleveren.' },
+            { title: 'Configuratie & migratie', description: 'Odoo wordt ingericht op uw processen; uw data verhuist gecontroleerd via testmigraties.' },
+            { title: 'Opleiding', description: 'Uw team wordt per rol opgeleid met uw eigen data, zodat iedereen zelfstandig kan werken.' },
+            { title: 'Livegang & nazorg', description: 'Gefaseerde go-live met korte opvolgmomenten en support die uw dossier écht kent.' },
+        ],
+        testimonials: [
+            { quote: 'Van vijf losse Excels naar één Odoo-omgeving: offertes, voorraad en facturatie eindelijk op één plek. De gefaseerde aanpak hield het behapbaar voor ons team.', author: 'Zaakvoerder KMO uit {city}' },
+            { quote: 'Wat ons overtuigde: eerlijk advies over wat we níet nodig hadden. De implementatie bleef daardoor binnen budget en de opleiding was concreet en praktisch.', author: 'Office manager, {city}' },
+        ],
+        ctas: [
+            'Klaar om uw administratie in {city} te vereenvoudigen?',
+            'Plan een vrijblijvende Odoo-demo op maat.',
+            'Start uw Odoo-traject met een gratis analysegesprek.',
+        ],
+    },
 }

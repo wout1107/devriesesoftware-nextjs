@@ -28,9 +28,10 @@ function Grain({ id, opacity, blend, freq = "0.8" }: { id: string; opacity: numb
 const SERVICES = [
   { n: "01", t: "Websites", d: "Professionele websites die je bedrijf online laten stralen — snel, vindbaar en eenvoudig te beheren.", f: ["Responsive op elk toestel", "Vindbaar in Google (SEO)", "Razendsnelle laadtijden"] },
   { n: "02", t: "Webshops", d: "Online verkopen? Wij bouwen een webshop die converteert — met betaling, productbeheer en facturen.", f: ["Volledig betaalsysteem", "Automatische facturen", "Mobiel-vriendelijk"], accent: true },
-  { n: "03", t: "Mobile apps", d: "Apps voor iPhone en Android die je klanten elke dag gebruiken — met push, offline en app store-publicatie.", f: ["iOS & Android", "Push notificaties", "Offline functionaliteit"] },
-  { n: "04", t: "Web applicaties", d: "Maatwerk systemen die je bedrijfsprocessen automatiseren — met gebruikersbeheer, rapportages en koppelingen.", f: ["Procesautomatisering", "Rapportages & analytics", "API-koppelingen"] },
-  { n: "05", t: "Onderhoud & support", d: "Zorgeloos digitaal: wij houden alles up-to-date, veilig en snel — met monitoring en backups.", f: ["Updates & beveiliging", "Performance monitoring", "Technische support"] },
+  { n: "03", t: "Odoo development", d: "Odoo ERP op maat van jouw bedrijf — implementatie, maatwerk modules en koppelingen met je bestaande tools.", f: ["Implementatie & configuratie", "Maatwerk modules", "API-koppelingen"] },
+  { n: "04", t: "Mobile apps", d: "Apps voor iPhone en Android die je klanten elke dag gebruiken — met push, offline en app store-publicatie.", f: ["iOS & Android", "Push notificaties", "Offline functionaliteit"] },
+  { n: "05", t: "Web applicaties", d: "Maatwerk systemen die je bedrijfsprocessen automatiseren — met gebruikersbeheer, rapportages en koppelingen.", f: ["Procesautomatisering", "Rapportages & analytics", "API-koppelingen"] },
+  { n: "06", t: "Onderhoud & support", d: "Zorgeloos digitaal: wij houden alles up-to-date, veilig en snel — met monitoring en backups.", f: ["Updates & beveiliging", "Performance monitoring", "Technische support"] },
 ];
 
 const PROJECTS = [
@@ -40,7 +41,7 @@ const PROJECTS = [
   { n: "04", cat: "Ambacht · industrie", t: "Verwilst Laswerken", d: "Een krachtige bedrijfssite voor een laswerkbedrijf — robuust, helder en met een duidelijke offerte-flow.", img: "/assets/verwilstlaswerken.webp", tags: ["Next.js", "SEO", "Contactflow"], flip: true },
 ];
 
-const TECH = ["React", "Next.js", "React Native", "Node.js", "Strapi", "Nginx", "Cloudflare", "TypeScript"];
+const TECH = ["React", "Next.js", "React Native", "Node.js", "Odoo", "Python", "Strapi", "Nginx", "Cloudflare", "TypeScript"];
 const MANIFESTO = "We bouwen digitale producten die snel laden, scherp ontworpen zijn en volledig van jou.".split(" ");
 const MANIFESTO_MUTED = "Geen sjablonen — enkel maatwerk.".split(" ");
 
@@ -71,7 +72,7 @@ export default function HomePage() {
             <div className="dc-hero-stats">
               <div><div className="dc-stat-n">5.0</div><div className="dc-stat-l">Google reviews</div></div>
               <div className="dc-stat-div" />
-              <div><div className="dc-stat-n">6</div><div className="dc-stat-l">kerndiensten</div></div>
+              <div><div className="dc-stat-n">7</div><div className="dc-stat-l">kerndiensten</div></div>
               <div className="dc-stat-div" />
               <div><div className="dc-stat-n">100<span className="dc-orange">%</span></div><div className="dc-stat-l">maatwerk</div></div>
             </div>
