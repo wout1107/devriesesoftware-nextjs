@@ -51,10 +51,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const cty = await loadCity(city)
     if (!cty) return { title: 'Pagina niet gevonden' }
     const url = `${SITE_URL}/regio/${city}`
-    const title = `Webdevelopment in ${cty.name} | Devriese Software`
-    const description = `Lokale web developer voor ${cty.name}. Websites, webshops, apps en software op maat. Persoonlijk contact, ${cty.distanceFromKanegem} km van Kanegem.`
+    const title = `Digitale partner in ${cty.name} | Devriese Software`
+    const description = `Lokale partner voor ${cty.name}: digitalisering, automatisatie, Odoo, software op maat, security en hosting. Persoonlijk contact op ${cty.distanceFromKanegem} km van Kanegem.`
     const ogImage = `/api/og?service=${encodeURIComponent(
-        'Web development',
+        'Digitalisatie & automatisatie',
     )}&city=${encodeURIComponent(cty.name)}`
     return {
         title,
@@ -117,15 +117,16 @@ export default async function RegionHub({ params }: PageProps) {
                     </FadeUp>
                     <FadeUp delay={0.1}>
                         <h1 className="seo__title">
-                            Web developer voor{' '}
+                            Digitale partner voor{' '}
                             <span className="seo__title-accent">{cty.name}</span>
                         </h1>
                     </FadeUp>
                     <FadeUp delay={0.2}>
                         <p className="seo__lead">
-                            Devriese Software bouwt websites, webshops en apps voor ondernemers in {cty.name} en omgeving.
+                            Devriese Software digitaliseert en automatiseert bedrijfsprocessen voor ondernemers in{' '}
+                            {cty.name} en omgeving — van Odoo en software op maat tot security, hosting en websites.
                             Vanuit Kanegem ({cty.distanceFromKanegem} km) bedienen we klanten in heel{' '}
-                            {PROVINCE_LABELS[cty.province] || cty.province}.
+                            {PROVINCE_LABELS[cty.province] || cty.province}, met een team van vijf specialisten.
                         </p>
                     </FadeUp>
                     <FadeUp delay={0.3}>
@@ -164,10 +165,10 @@ export default async function RegionHub({ params }: PageProps) {
                         <FadeUp delay={0.15}>
                             <p className="seo__body">
                                 Het lokale ondernemersweefsel — {cityInfo.economy.toLowerCase()} —
-                                vraagt om websites, webshops en applicaties die snel laden, vlot
-                                vindbaar zijn in Google en vertrouwen wekken. Als lokale partner op{' '}
-                                {cty.distanceFromKanegem} km bedienen we ondernemers in {cty.name}{' '}
-                                persoonlijk en met korte communicatielijnen.
+                                vraagt om systemen die tijd besparen in plaats van kosten: processen die
+                                digitaal lopen, software die met elkaar praat en infrastructuur die
+                                gewoon draait. Als lokale partner op {cty.distanceFromKanegem} km bedienen
+                                we ondernemers in {cty.name} persoonlijk en met korte communicatielijnen.
                             </p>
                         </FadeUp>
                         {cityInfo.knownFor.length > 0 && (
@@ -194,7 +195,7 @@ export default async function RegionHub({ params }: PageProps) {
                                 Onze diensten in {cty.name}
                             </h2>
                             <p className="seo__lead seo__lead--centered">
-                                Van eenvoudige one-pager tot complex SaaS-platform — wij dekken alle web-development noden af.
+                                Van procesanalyse en ERP tot software op maat, security, hosting en websites — één partner voor uw volledige digitale werking.
                             </p>
                         </div>
                     </FadeUp>

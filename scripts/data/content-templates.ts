@@ -17,7 +17,7 @@ export type ServiceTemplates = {
 // Placeholders: {city} {province} {distance} {neighbor1} {neighbor2} {neighbor3}
 
 export const localAdvantageTemplates: string[] = [
-    `Vanuit Kanegem (deelgemeente van Tielt) bedienen wij klanten in {city} en omgeving al sinds de start van Devriese Software. De afstand bedraagt slechts {distance} kilometer, wat betekent dat een persoonlijk gesprek bij u op kantoor zo geregeld is. Geen ticketsystemen, geen tussenpersonen — gewoon direct contact met de developer die uw project bouwt.
+    `Vanuit Kanegem (deelgemeente van Tielt) bedienen wij klanten in {city} en omgeving al sinds de start van Devriese Software. De afstand bedraagt slechts {distance} kilometer, wat betekent dat een persoonlijk gesprek bij u op kantoor zo geregeld is. U krijgt één vast aanspreekpunt in België, met een ontwikkelteam van vijf mensen erachter — geen ticketsysteem waarin uw vraag verdwijnt.
 
 Wij kennen de ondernemerscultuur in {province} en weten wat KMO's en zelfstandigen in {city} verwachten van een digitale partner: kwaliteit, transparantie en eerlijke prijzen. Ook bedrijven uit buurgemeenten als {neighbor1}, {neighbor2} en {neighbor3} kloppen regelmatig bij ons aan voor gelijkaardige projecten.
 
@@ -27,23 +27,23 @@ Onze West-Vlaamse no-nonsense aanpak betekent: heldere afspraken, vaste prijzen 
 
 Wij werken al voor ondernemers verspreid over {province}, met een sterke aanwezigheid in {city}, {neighbor1} en {neighbor2}. Dat betekent dat wij de regionale markt grondig kennen — uw concurrenten, uw doelgroep, uw lokale zoektrends.
 
-Wat ons onderscheidt van grote bureaus: u krijgt geen account-manager als tussenpersoon. U spreekt rechtstreeks met de developer die de code schrijft. Korte communicatielijnen, snelle iteraties, geen e-mail die in een ticketsysteem verdwijnt.`,
+Wat ons onderscheidt van grote bureaus: u krijgt geen account-manager als tussenpersoon, maar rechtstreeks contact met wie uw dossier opvolgt. Achter dat aanspreekpunt staat een team van vijf ontwikkelaars, zodat ook grotere trajecten vlot doorlopen. Korte communicatielijnen, snelle iteraties, geen e-mail die ergens blijft hangen.`,
 
-    `Werken met een ontwikkelaar uit de eigen regio scheelt tijd, miscommunicatie en uiteindelijk geld. Vanaf onze locatie in Kanegem zitten we in {distance} minuten rijden in {city}. Dat klinkt logisch, maar het maakt een wereld van verschil bij complexe projecten waar regelmatig overleg nodig is.
+    `Werken met een digitale partner uit de eigen regio scheelt tijd, miscommunicatie en uiteindelijk geld. Vanaf onze locatie in Kanegem zitten we in {distance} minuten rijden in {city}. Dat klinkt logisch, maar het maakt een wereld van verschil bij digitaliserings- en automatiseringstrajecten waar regelmatig overleg nodig is.
 
-Onze klantenkring strekt zich uit over heel {province}. Bedrijven in {city} kiezen voor ons omwille van dezelfde redenen als ondernemers in {neighbor1} en {neighbor2}: vakkennis op niveau, een gezicht achter het werk, en de zekerheid dat we ook na oplevering bereikbaar blijven voor onderhoud.
+Onze klantenkring strekt zich uit over heel {province}. Bedrijven in {city} kiezen voor ons omwille van dezelfde redenen als ondernemers in {neighbor1} en {neighbor2}: vakkennis op niveau, een gezicht achter het werk, en de zekerheid dat we ook na oplevering bereikbaar blijven voor onderhoud en support.
 
 Wij begrijpen ook wat lokaal ondernemen in {province} inhoudt: hard werken, eerlijk verdienen, en geen geld verspillen aan dingen die geen waarde toevoegen. Onze aanpak weerspiegelt dat.`,
 
-    `Devriese Software werd opgericht door Wout Devriese in Kanegem, op {distance} km van {city}. Die nabijheid is bewust: lokale bedrijven verdienen lokale partners die hun markt kennen en bereikbaar zijn. We werken voor klanten verspreid over {province}, met name in {city}, {neighbor1}, {neighbor2} en {neighbor3}.
+    `Devriese Software werd opgericht in Kanegem, op {distance} km van {city}, en groeide uit tot een team van vijf specialisten in software, ERP, automatisatie en infrastructuur. Die nabijheid is bewust: lokale bedrijven verdienen lokale partners die hun markt kennen en bereikbaar zijn. We werken voor klanten verspreid over {province}, met name in {city}, {neighbor1}, {neighbor2} en {neighbor3}.
 
-Een fysiek bezoek bij u op kantoor of bij ons in Kanegem regelen we vlot. Voor de meeste contactmomenten volstaat een videocall, maar bij grote projecten verkiezen we minstens één live sessie. Zo voelen we de sfeer van uw bedrijf en vertalen we die naar het ontwerp.
+Een fysiek bezoek bij u op kantoor of bij ons in Kanegem regelen we vlot. Voor de meeste contactmomenten volstaat een videocall, maar bij grotere trajecten verkiezen we minstens één live sessie op de werkvloer. Zo zien we hoe uw bedrijf echt werkt en vertalen we dat naar de juiste oplossing.
 
 In {province} weten ondernemers wat ze willen: oplossingen die werken, geen luchtkastelen. Daar sluiten we naadloos op aan met concrete deliverables, vaste prijzen en transparante timing.`,
 
-    `Voor bedrijven in {city} is het kiezen van een digitale partner geen kleine beslissing. Een lokale ontwikkelaar in {province} biedt voordelen die nationale bureaus moeilijk evenaren. Vanuit Kanegem rijden we in {distance} km bij u langs voor strategie-gesprekken, design-reviews of trainings.
+    `Voor bedrijven in {city} is het kiezen van een digitale partner geen kleine beslissing. Een lokaal team in {province} biedt voordelen die nationale bureaus moeilijk evenaren. Vanuit Kanegem rijden we in {distance} km bij u langs voor strategiegesprekken, procesanalyses of opleidingen.
 
-Wij hebben in de loop der jaren projecten opgeleverd in {city}, {neighbor1}, {neighbor2} en {neighbor3}. Die ervaring helpt ons om snel de juiste vragen te stellen en valkuilen te vermijden die typerend zijn voor uw markt.
+Wij hebben in de loop der jaren projecten opgeleverd in {city}, {neighbor1}, {neighbor2} en {neighbor3}. Die ervaring helpt ons om snel de juiste vragen te stellen en valkuilen te vermijden die typerend zijn voor uw markt. Met vijf mensen in het team kunnen we meerdere trajecten tegelijk opvolgen zonder dat uw dossier stilvalt.
 
 Onze prijzen zijn West-Vlaams: scherp, eerlijk, zonder verborgen kosten. U weet vooraf wat u betaalt en wat u krijgt. Dat schept duidelijkheid voor beide partijen en voorkomt onaangename verrassingen onderweg.`,
 ]
@@ -777,6 +777,270 @@ Rapportering zetten we vanaf dag één goed: dashboards per rol, automatische ma
             'Klaar om uw administratie in {city} te vereenvoudigen?',
             'Plan een vrijblijvende Odoo-demo op maat.',
             'Start uw Odoo-traject met een gratis analysegesprek.',
+        ],
+    },
+
+    'digitalisering': {
+        metaTitles: [
+            'Digitalisering voor bedrijven in {city} | Devriese Software',
+            'Bedrijfsprocessen digitaliseren in {city}',
+            '{city}: digitalisering van uw KMO | Devriese',
+            'Digitaliseringspartner voor {city} — Devriese Software',
+        ],
+        metaDescriptions: [
+            'Bedrijfsprocessen digitaliseren in {city}? Van papier en Excel naar één digitaal systeem. Procesanalyse, implementatie en opleiding door een vast team.',
+            'Digitalisering voor KMO\'s in {city}: offertes, planning, dossiers en facturatie in één omgeving. Minder dubbel werk, meer overzicht. Vrijblijvend gesprek.',
+            'Nog te veel papier en Excel in uw bedrijf in {city}? Wij digitaliseren uw processen stap voor stap, met vaste prijzen en opleiding inbegrepen.',
+        ],
+        h1s: [
+            'Digitalisering voor bedrijven in {city}',
+            'Uw bedrijfsprocessen digitaliseren in {city}',
+            'Digitaliseringspartner voor KMO\'s in {city}',
+        ],
+        intros: [
+            `Veel bedrijven in {city} draaien nog op een mix van papier, losse Excels en een mailbox als archief. Dat werkt — tot het niet meer werkt: informatie die zoek raakt, dubbel ingevoerde gegevens, en niemand die exact weet wat de status van een dossier is. Digitalisering lost dat op, maar enkel als je begint bij het proces en niet bij de software. Wij brengen uw werking in kaart en bouwen daarna één digitale omgeving waarin alles samenkomt.`,
+            `Digitaliseren is geen doel op zich. Het doel is minder tijd verliezen aan administratie en meer zekerheid over wat er in uw bedrijf gebeurt. Voor KMO's in {city} en heel {province} pakken wij dat pragmatisch aan: we starten bij de processen die het meeste tijd kosten, digitaliseren die eerst, en breiden pas uit wanneer uw team mee is. Zo ziet u resultaat in weken, niet in jaren.`,
+            `Van offerte tot factuur, van werkbon tot dossier: elke stap die vandaag manueel gebeurt, kan digitaal sneller en met minder fouten. Vanuit Kanegem (op {distance} km van {city}) begeleiden wij bedrijven in de volledige digitalisering van hun werking. Met een team van vijf specialisten hebben we de capaciteit om ook grotere trajecten binnen een realistische timing af te ronden.`,
+        ],
+        expertise: [
+            `Een digitaliseringstraject start bij ons altijd met een procesanalyse op de werkvloer. We volgen een order of dossier van begin tot eind en noteren elke stap, elk formulier en elke keer dat informatie wordt overgetypt. Die inventaris toont meteen waar de winst zit — vaak in stappen waarvan niemand nog wist waarom ze bestonden.
+
+Daarna kiezen we de juiste basis: een bestaand pakket zoals Odoo waar dat kan, maatwerk waar dat moet. Die keuze maken we op cijfers, niet op voorkeur. Voor veel bedrijven in {city} is een slim geconfigureerd standaardpakket met een beperkte laag maatwerk de goedkoopste én snelste weg.
+
+Documenten worden papierloos: digitale werkbonnen, offertes met online handtekening, facturen die automatisch vertrekken en een centraal archief waar iedereen met de juiste rechten bij kan. Wat u vandaag in een klasseerkast bewaart, is morgen doorzoekbaar op twee seconden.`,
+            `Wij werken in fases, want een big-bang digitalisering strandt bijna altijd. Fase één is het proces dat het meeste pijn doet — meestal offertes en facturatie of planning. Zodra dat draait en het team het gewoon is, volgt de volgende fase. Elke fase heeft een eigen scope, vaste prijs en oplevermoment.
+
+Data-integriteit is daarbij het gevoeligste punt. Klantenbestanden, artikellijsten, prijsafspraken en historiek migreren we gecontroleerd, met testrondes en validatie door uw eigen mensen. Zo start u met correcte gegevens in plaats van met een digitale versie van de bestaande rommel.
+
+Opleiding zit standaard in het traject. We trainen per rol met uw eigen data: wie offertes maakt leert de offerteflow, wie op de werf staat leert de mobiele werkbon. Kort, praktisch en met een handleiding die achteraf ook echt gebruikt wordt.`,
+            `Digitalisering rendeert enkel als het gedragen wordt. Daarom betrekken we vanaf de analyse de mensen die er dagelijks mee moeten werken. Zij weten het best waar de knelpunten zitten, en wie meedenkt aan de oplossing gebruikt ze achteraf ook. Voor bedrijven in {province} maakt dat het verschil tussen software die leeft en software die stof vangt.
+
+We houden rekening met de Belgische realiteit: BTW-regels, e-facturatie via Peppol, sociale documenten en de bewaartermijnen die de wetgever oplegt. Ook GDPR nemen we mee in het ontwerp — wie welke persoonsgegevens mag zien, hoe lang die bewaard blijven en hoe u een verwijderverzoek afhandelt.
+
+Na oplevering blijft u niet achter met een systeem en een handleiding. We volgen de eerste maanden actief op, meten of de beoogde tijdswinst er effectief is en sturen bij waar nodig. Digitalisering is een traject, geen levering.`,
+        ],
+        faqs: [
+            { q: 'Wat kost een digitaliseringstraject in {city}?', a: 'Een eerste fase — bijvoorbeeld offertes en facturatie digitaliseren — start doorgaans rond €4.000 à €8.000. Grotere trajecten met meerdere afdelingen en datamigratie lopen op tot €25.000, maar altijd opgesplitst in fases met een vaste prijs per fase.' },
+            { q: 'Waar begin ik best als KMO?', a: 'Bij het proces dat vandaag het meeste tijd of frustratie kost. Vaak is dat offertes en facturatie, of de planning van mensen en materiaal. We meten in de analyse hoeveel uren dat proces nu kost, zodat de winst achteraf zwart op wit vaststaat.' },
+            { q: 'Moeten we al onze software vervangen?', a: 'Zelden. Vaak volstaat het om bestaande systemen te koppelen zodat data maar één keer wordt ingevoerd. Vervangen doen we alleen wanneer een pakket het proces echt in de weg staat — en dan met een duidelijke kosten-batenberekening.' },
+            { q: 'Hoe lang duurt zo een traject?', a: 'Een eerste fase staat gemiddeld in 6 tot 10 weken live. Een volledig traject over meerdere afdelingen loopt 4 tot 9 maanden, bewust gefaseerd zodat uw team elke stap kan verwerken zonder dat de dagelijkse werking eronder lijdt.' },
+            { q: 'Wat als ons team niet mee wil?', a: 'Dat is de belangrijkste risicofactor, en daarom betrekken we uw mensen vanaf de analyse. Wie mee mag denken over de oplossing, gebruikt ze achteraf ook. Daarnaast trainen we per rol met echte data en blijven we de eerste maanden bereikbaar voor vragen.' },
+            { q: 'Zijn onze gegevens veilig en GDPR-conform?', a: 'Ja. We hosten binnen de EU, werken met rolgebaseerde toegangsrechten, versleutelde verbindingen en dagelijkse backups. In het ontwerp leggen we vast wie welke persoonsgegevens mag zien en hoe lang die bewaard blijven.' },
+            { q: 'Komen jullie langs in {city} voor de analyse?', a: 'Ja, en dat doen we het liefst. Vanuit Kanegem is {city} {distance} km rijden. Een procesanalyse doe je niet via een videocall: we willen zien hoe uw team écht werkt, inclusief de work-arounds die niemand nog opmerkt.' },
+            { q: 'Kunnen we later nog uitbreiden?', a: 'Daar bouwen we bewust op. Elke fase wordt opgezet met de volgende in gedachten: open koppelingen, propere datastructuur en documentatie. Uitbreiden betekent dus aanbouwen, niet opnieuw beginnen.' },
+        ],
+        processSteps: [
+            { title: 'Procesanalyse', description: 'We volgen uw processen op de werkvloer en meten waar tijd en informatie verloren gaan.' },
+            { title: 'Digitaliseringsplan', description: 'U krijgt een gefaseerd plan met scope, vaste prijzen en verwachte tijdswinst per fase.' },
+            { title: 'Bouwen & migreren', description: 'We richten het systeem in, migreren uw data gecontroleerd en testen samen met uw team.' },
+            { title: 'Opleiding & opvolging', description: 'Training per rol, gefaseerde livegang en actieve opvolging van de resultaten.' },
+        ],
+        testimonials: [
+            { quote: 'Onze werkbonnen zaten in drie mappen en twee Excels. Nu zit alles in één systeem en weet ik \'s avonds exact wat er die dag gebeurd is.', author: 'Zaakvoerder KMO uit {city}' },
+            { quote: 'Ze begonnen niet met software verkopen maar met kijken hoe wij werken. Dat leverde meteen twee processen op die we gewoon konden schrappen.', author: 'Operations manager, {city}' },
+        ],
+        ctas: [
+            'Klaar om uw bedrijf in {city} te digitaliseren?',
+            'Plan een vrijblijvende procesanalyse.',
+            'Vraag een digitaliseringsplan aan voor uw KMO.',
+        ],
+    },
+
+    'procesautomatisering': {
+        metaTitles: [
+            'Procesautomatisering in {city} | Devriese Software',
+            'Bedrijfsprocessen automatiseren in {city}',
+            '{city}: automatisatie voor KMO\'s | Devriese',
+            'Automatisering & API-koppelingen in {city}',
+        ],
+        metaDescriptions: [
+            'Processen automatiseren in {city}? Wij koppelen systemen, automatiseren workflows en schrappen repetitief werk. Terugverdientijd vooraf berekend.',
+            'Automatisatie voor bedrijven in {city}: API-koppelingen, automatische documenten, mails en rapporten. Bespaar uren per week. Vrijblijvend gesprek.',
+            'Nog te veel overtypen in uw bedrijf in {city}? Wij automatiseren repetitieve taken met koppelingen en workflows. Vaste prijzen, meetbaar resultaat.',
+        ],
+        h1s: [
+            'Procesautomatisering in {city}',
+            'Repetitief werk automatiseren in {city}',
+            'Automatisatie voor bedrijven in {city}',
+        ],
+        intros: [
+            `Elke keer dat iemand in uw bedrijf in {city} gegevens van het ene scherm naar het andere overtypt, betaalt u twee keer: één keer voor de tijd, één keer voor de fout die er ooit insluipt. Automatisatie haalt die stappen weg. Systemen die met elkaar praten, documenten die zichzelf aanmaken, mails en taken die automatisch vertrekken — zonder dat er iemand aan moet denken.`,
+            `De meeste KMO's in {province} verliezen wekelijks uren aan werk dat een computer beter doet: bestellingen overzetten, facturen opmaken, rapporten samenstellen, herinneringen versturen. Wij brengen die taken in kaart, berekenen wat ze u vandaag kosten en automatiseren wat de investering terugverdient. Wat niet rendeert, raden we af — ook dat is eerlijk advies.`,
+            `Automatisatie hoeft geen groot project te zijn. Vaak start het met één koppeling die twee systemen laat samenwerken, en groeit het van daaruit. Vanuit Kanegem (op {distance} km van {city}) bouwen wij automatiseringen voor bedrijven in heel {province}: van een simpele integratie tot volledig geautomatiseerde order-to-cash flows.`,
+        ],
+        expertise: [
+            `We automatiseren op drie niveaus. Koppelingen tussen systemen via API of webhooks, zodat data maar één keer wordt ingevoerd: uw webshop naar uw ERP, uw ERP naar uw boekhouding, uw planningstool naar de agenda's van uw team. Workflows binnen een systeem: statussen die automatisch verspringen, taken die toegewezen worden, goedkeuringen die vanzelf naar de juiste persoon gaan. En achtergrondprocessen: nachtelijke synchronisaties, rapporten die zichzelf mailen, bestanden die automatisch verwerkt worden.
+
+Technisch werken we met wat past bij uw situatie. Voor eenvoudige koppelingen volstaat vaak een low-code platform zoals Make of n8n. Voor volume, betrouwbaarheid of complexe logica schrijven we zelf services in Python of Node.js, met logging en foutafhandeling zodat u ziet wanneer er iets misloopt in plaats van het weken later te ontdekken.
+
+Elke automatisering krijgt een terugverdienberekening vooraf: hoeveel uren per maand worden bespaard, tegen welke kost. Voor bedrijven in {city} betekent dat een beslissing op cijfers in plaats van op buikgevoel.`,
+            `Documentautomatisatie levert bij KMO's meestal het snelste resultaat op. Offertes, contracten, werkbonnen, leveringsbons en facturen genereren we automatisch uit de data die al in uw systeem zit — in uw huisstijl, met de juiste voorwaarden en meteen verstuurd naar de juiste persoon. Wat vroeger een halfuur kopiëren en plakken was, is dan één klik.
+
+Ook opvolging automatiseren we: herinneringen voor onbetaalde facturen, verjaardagen van contracten, onderhoudsintervallen, aflopende certificaten. Precies de dingen die in de dagelijkse drukte vergeten worden en achteraf geld kosten.
+
+We bouwen altijd met een noodrem: elke geautomatiseerde flow heeft logging, een duidelijke foutmelding en een manier om manueel in te grijpen. Automatisatie mag nooit een zwarte doos worden waar niemand nog bij kan.`,
+            `Voor complexere trajecten kijken we naar de volledige keten in plaats van naar losse taken. Een order-to-cash flow bijvoorbeeld: bestelling komt binnen via webshop of mail, wordt automatisch aangemaakt in het ERP, triggert de picking in het magazijn, genereert de leveringsbon, maakt de factuur op, verstuurt die via Peppol en volgt de betaling op. Elke schakel die u manueel houdt, kost tijd en vertraagt de rest.
+
+Bij bedrijven in {province} met veel binnenkomende documenten zetten we documentverwerking in: inkomende facturen en bestelbonnen worden automatisch uitgelezen, gekoppeld aan de juiste leverancier en klaargezet ter goedkeuring. De boekhouding houdt de controle, maar niet meer het typwerk.
+
+We starten altijd klein en meetbaar. Eén proces automatiseren, resultaat aantonen, dan pas uitbreiden. Zo blijft het risico beperkt en bouwt u vertrouwen op — bij uzelf en bij uw team.`,
+        ],
+        faqs: [
+            { q: 'Wat kost procesautomatisering in {city}?', a: 'Een eenvoudige koppeling tussen twee systemen ligt tussen €800 en €2.500. Een uitgewerkte flow met documentgeneratie en opvolging kost doorgaans €3.000 tot €10.000. We berekenen vooraf de bespaarde uren, zodat u de terugverdientijd kent voor u beslist.' },
+            { q: 'Hoe weet ik of automatisatie bij ons rendeert?', a: 'Door te meten. In de analyse tellen we hoe vaak een taak voorkomt en hoeveel tijd ze kost. Een taak die twee keer per dag tien minuten kost, is jaarlijks ruim honderd uur. Rendeert het niet, dan zeggen we dat.' },
+            { q: 'Werken jullie met bestaande software of bouwen jullie zelf?', a: 'Beide. Voor eenvoudige koppelingen gebruiken we platformen als Make of n8n — goedkoper en sneller. Voor volume, complexe logica of gevoelige data schrijven we eigen services in Python of Node.js die u volledig in eigendom krijgt.' },
+            { q: 'Wat als er iets misloopt in een geautomatiseerde flow?', a: 'Elke flow krijgt logging, foutmeldingen en een manuele noodprocedure. U krijgt een melding wanneer iets faalt, met genoeg context om te weten wat er aan de hand is. Automatisatie zonder zicht op fouten is een risico, geen oplossing.' },
+            { q: 'Kunnen jullie koppelen met ons huidige pakket?', a: 'In de meeste gevallen wel. Pakketten met een API koppelen we rechtstreeks; bij oudere software werken we met bestandsuitwisseling of database-integratie. Tijdens de analyse checken we concreet wat technisch mogelijk is.' },
+            { q: 'Hoe lang duurt een automatiseringsproject?', a: 'Een enkele koppeling staat vaak binnen één tot twee weken live. Een uitgewerkte keten met documentgeneratie en opvolging duurt 4 tot 8 weken, inclusief testen op een aparte omgeving voor we productie raken.' },
+            { q: 'Verliezen mijn medewerkers hierdoor hun job?', a: 'In de praktijk zien we het omgekeerde: mensen doen minder overtypwerk en meer werk waar ze effectief voor aangenomen zijn. Bij groeiende bedrijven in {city} betekent automatisatie vaak dat er niet extra moet aangeworven worden.' },
+            { q: 'Blijven de automatiseringen werken als onze software verandert?', a: 'We bouwen modulair en documenteren elke koppeling. Verandert er een systeem, dan passen we het betrokken onderdeel aan zonder de rest te herbouwen. Onderhoud kan via een supportcontract of per interventie.' },
+        ],
+        processSteps: [
+            { title: 'Taken in kaart', description: 'We inventariseren repetitieve taken en meten wat ze vandaag kosten aan tijd en fouten.' },
+            { title: 'Businesscase', description: 'Per automatisering berekenen we kost, besparing en terugverdientijd. U beslist op cijfers.' },
+            { title: 'Bouwen & testen', description: 'We bouwen de koppelingen en flows en testen ze volledig op een aparte omgeving.' },
+            { title: 'Live & monitoren', description: 'Gecontroleerde uitrol met logging, foutmeldingen en opvolging van het effectieve resultaat.' },
+        ],
+        testimonials: [
+            { quote: 'Onze bestellingen belandden vroeger via mail in een Excel en dan pas in het ERP. Nu gebeurt dat vanzelf. Dat scheelt ons makkelijk een halve dag per week.', author: 'Zaakvoerder KMO uit {city}' },
+            { quote: 'De terugverdientijd stond vooraf op papier en klopte. Na vier maanden was de investering terug, en de fouten bij het overtypen zijn gewoon verdwenen.', author: 'Financieel verantwoordelijke, {city}' },
+        ],
+        ctas: [
+            'Welke taken kan uw bedrijf in {city} automatiseren?',
+            'Vraag een gratis automatiseringsscan aan.',
+            'Bereken samen met ons uw terugverdientijd.',
+        ],
+    },
+
+    'cybersecurity': {
+        metaTitles: [
+            'Cybersecurity voor bedrijven in {city} | Devriese Software',
+            'IT-beveiliging & security audit in {city}',
+            '{city}: cybersecurity voor KMO\'s | Devriese',
+            'Cybersecurity partner voor bedrijven in {city}',
+        ],
+        metaDescriptions: [
+            'Cybersecurity voor KMO\'s in {city}: security audit, hardening, MFA, geteste backups en 24/7 monitoring. Concrete maatregelen, geen angstverkoop.',
+            'Is uw bedrijf in {city} veilig tegen phishing en ransomware? Wij voeren een security audit uit en dichten de gaten. NIS2- en GDPR-bewust.',
+            'IT-beveiliging voor bedrijven in {city}. Risico\'s in kaart, kwetsbaarheden gedicht, monitoring actief. Vast aanspreekpunt, vaste prijzen.',
+        ],
+        h1s: [
+            'Cybersecurity voor bedrijven in {city}',
+            'IT-beveiliging voor uw KMO in {city}',
+            'Security audit & bescherming in {city}',
+        ],
+        intros: [
+            `Eén verkeerde klik op een phishingmail kan een bedrijf in {city} dagen platleggen. Ransomware maakt allang geen onderscheid meer tussen multinationals en KMO's — integendeel, kleinere bedrijven zijn een makkelijker doelwit omdat de basisbescherming er vaak ontbreekt. Wij brengen uw werkelijke risico's in kaart, dichten de belangrijkste gaten eerst en zorgen dat u weet wat te doen wanneer er toch iets gebeurt.`,
+            `Cybersecurity voor een KMO in {province} hoeft niet te draaien rond dure enterprise-tools. De grootste winst zit in de basis: geen verouderde software, meervoudige authenticatie op alles wat naar buiten kijkt, backups die effectief teruggezet kunnen worden, en medewerkers die een phishingmail herkennen. Wij zetten die basis correct neer en houden ze daarna in stand.`,
+            `Met NIS2 en de GDPR is beveiliging voor steeds meer bedrijven in {city} ook een juridische kwestie geworden — zeker wanneer u toeleverancier bent van grotere spelers die bewijs vragen van uw maatregelen. Vanuit Kanegem (op {distance} km van {city}) voeren wij security audits uit, implementeren we verbeteringen en documenteren we wat er in orde is, zodat u dat kan aantonen.`,
+        ],
+        expertise: [
+            `Een audit start met een volledig beeld: welke systemen draaien er, welke staan er open naar het internet, wie heeft toegang tot wat, en waar staan uw gegevens. In de praktijk vinden we bij bijna elke KMO minstens één vergeten server, een oud VPN-account van een medewerker die al twee jaar weg is, of een beheerderswachtwoord dat door meerdere mensen gedeeld wordt.
+
+Daarna prioriteren we. Niet alles is even dringend, en een lijst van tachtig bevindingen helpt niemand. U krijgt de risico's gerangschikt op impact en kans, met per punt een concrete actie, een inschatting van de kost en een duidelijke aanbeveling of het nu, later of nooit moet worden opgelost.
+
+De uitvoering doen we zelf: patchbeleid, hardening van servers en toepassingen, MFA uitrollen, rechten opkuisen, verouderde protocollen uitschakelen en netwerksegmentatie waar het zin heeft. Voor bedrijven in {city} betekent dat één partij die zowel de analyse als de oplossing levert.`,
+            `Backups zijn het laatste vangnet en tegelijk het vaakst verwaarloosde onderdeel. Wij controleren niet alleen óf er backups draaien, maar ook of ze effectief teruggezet kunnen worden — met een echte hersteltest, niet met een groen vinkje in een dashboard. Daarbij hanteren we het principe dat minstens één kopie offline of onveranderbaar staat, buiten bereik van ransomware die ook uw backupserver zoekt.
+
+Monitoring zetten we op waar het waarde heeft: verdachte aanmeldingen, ongewone datatransfers, systemen die stilvallen. U wordt verwittigd wanneer er iets aan de hand is, met duidelijke instructies in plaats van een technische logregel.
+
+Ook het menselijke deel pakken we aan. De meeste incidenten starten bij een mail, niet bij een technisch lek. Korte, praktische awareness-sessies voor uw team in {city} — met echte voorbeelden uit uw eigen sector — leveren doorgaans meer op dan de duurste firewall.`,
+            `Voor bedrijven met een webshop, klantenportaal of eigen applicatie kijken we ook naar de applicatiekant: injectie- en toegangsfouten, verkeerd geconfigureerde headers, verouderde libraries met bekende kwetsbaarheden, en API's die meer data teruggeven dan bedoeld. Omdat wij zelf software bouwen, herkennen we die fouten sneller — en kunnen we ze ook meteen laten herstellen.
+
+We werken uitsluitend op systemen waarvoor u ons schriftelijk opdracht geeft, met een duidelijk afgebakende scope. Alle bevindingen blijven vertrouwelijk en worden aan u gerapporteerd, niet elders gedeeld.
+
+Wanneer er toch iets misgaat, telt vooral hoe snel u reageert. Daarom leggen we vooraf een incidentplan vast: wie belt wie, welke systemen gaan als eerste van het net, hoe communiceert u naar klanten, en wanneer is een melding aan de Gegevensbeschermingsautoriteit verplicht. Dat plan schrijft u beter op een rustige dag dan op de dag zelf.`,
+        ],
+        faqs: [
+            { q: 'Wat kost een security audit in {city}?', a: 'Een basisaudit voor een kleine KMO ligt tussen €1.200 en €2.500 en levert een geprioriteerde risicolijst met concrete acties op. Bij grotere omgevingen of een applicatie-audit loopt dat op naar €3.500 tot €8.000, altijd met vaste prijs en afgebakende scope.' },
+            { q: 'Wij zijn een kleine KMO — zijn wij wel een doelwit?', a: 'Zeker. De meeste aanvallen zijn niet gericht maar geautomatiseerd: ze zoeken gewoon systemen met een gekende kwetsbaarheid. Kleinere bedrijven in {city} worden juist vaker geraakt omdat de basisbescherming ontbreekt.' },
+            { q: 'Wat is het belangrijkste dat we vandaag kunnen doen?', a: 'Meervoudige authenticatie op mail en alles wat van buitenaf bereikbaar is, en een backup waarvan u het terugzetten effectief getest heeft. Die twee maatregelen samen voorkomen of beperken het grootste deel van de schade.' },
+            { q: 'Helpen jullie ons in orde te zijn met NIS2?', a: 'Ja. We toetsen uw situatie af aan de vereisten die op u van toepassing zijn, maken een gap-analyse en werken een verbeterplan uit. Ook de documentatie die u moet kunnen voorleggen aan klanten of auditors leveren we mee.' },
+            { q: 'Doen jullie ook penetratietesten?', a: 'We voeren gerichte kwetsbaarheidstesten uit op systemen en applicaties, uitsluitend binnen een schriftelijk afgesproken scope en met uw expliciete toestemming. Voor zwaardere, gecertificeerde pentesten werken we samen met gespecialiseerde partners.' },
+            { q: 'Wat gebeurt er als we toch getroffen worden?', a: 'Dan telt snelheid. We leggen vooraf een incidentplan vast: wie verwittigd wordt, welke systemen als eerste geïsoleerd worden, hoe u communiceert en wanneer melding aan de Gegevensbeschermingsautoriteit verplicht is. Bij een incident helpen we bij indamming en herstel.' },
+            { q: 'Geven jullie opleiding aan ons personeel?', a: 'Ja. Korte, praktische awareness-sessies met echte voorbeelden uit uw sector, bij u op kantoor in {city} of online. De meeste incidenten starten bij een mail, dus dat is vaak de best renderende investering.' },
+            { q: 'Kunnen jullie ook onze bestaande IT-partner aanvullen?', a: 'Dat doen we regelmatig. Uw IT-leverancier beheert het dagelijkse; wij kijken met een onafhankelijke blik naar de beveiliging en leveren de bevindingen aan u. De uitvoering kan bij hen of bij ons liggen, zoals u verkiest.' },
+        ],
+        processSteps: [
+            { title: 'Inventaris & audit', description: 'We brengen systemen, toegangen en data in kaart en zoeken gericht naar kwetsbaarheden.' },
+            { title: 'Risicorapport', description: 'U krijgt de bevindingen gerangschikt op impact, met per punt een concrete actie en kostprijs.' },
+            { title: 'Herstel & hardening', description: 'Patchen, MFA, rechten opkuisen, backups testen en configuraties dichtzetten.' },
+            { title: 'Monitoring & opleiding', description: 'Alarmering bij verdacht gedrag, een incidentplan en awareness-training voor uw team.' },
+        ],
+        testimonials: [
+            { quote: 'De audit legde een oude server bloot die nog open stond naar het internet. Niemand wist er nog van. Twee weken later was alles opgekuist en gedocumenteerd.', author: 'Zaakvoerder KMO uit {city}' },
+            { quote: 'Geen doemverhalen, wel een lijstje met wat dringend was en wat kon wachten. Daardoor konden we het gespreid over het jaar budgetteren.', author: 'IT-verantwoordelijke, {city}' },
+        ],
+        ctas: [
+            'Hoe veilig staat uw bedrijf in {city} er echt voor?',
+            'Vraag een vrijblijvende security scan aan.',
+            'Plan uw security audit met een vast aanspreekpunt.',
+        ],
+    },
+
+    'webhosting': {
+        metaTitles: [
+            'Hosting & serverbeheer in {city} | Devriese Software',
+            'Managed webhosting voor bedrijven in {city}',
+            '{city}: betrouwbare hosting op EU-servers | Devriese',
+            'Serverbeheer en hosting voor KMO\'s in {city}',
+        ],
+        metaDescriptions: [
+            'Managed hosting voor bedrijven in {city}: EU-datacenters, SSL, dagelijkse backups, monitoring en updates. Eén partij voor code én server.',
+            'Hosting en serverbeheer in {city}. 99,9% uptime, GDPR-conform binnen de EU, backups en security inbegrepen. Vast aanspreekpunt, geen wachtrij.',
+            'Website, webshop of Odoo laten hosten in {city}? Wij beheren uw server volledig: updates, beveiliging, monitoring en snel herstel bij incidenten.',
+        ],
+        h1s: [
+            'Hosting & serverbeheer in {city}',
+            'Managed hosting voor bedrijven in {city}',
+            'Betrouwbare hosting voor uw KMO in {city}',
+        ],
+        intros: [
+            `Hosting merkt u pas wanneer het misgaat. Een trage webshop op maandagochtend, een mailserver die weigert, een certificaat dat stilletjes verlopen is: allemaal problemen die klanten in {city} rechtstreeks voelen. Wij hosten uw website, webshop, Odoo of maatwerk-applicatie op beheerde servers binnen de EU, en nemen updates, beveiliging, backups en monitoring volledig over.`,
+            `Het grootste voordeel van hosting bij uw bouwer is dat er geen vinger meer gewezen wordt. Ligt het aan de code of aan de server? Bij ons is dat dezelfde vraag aan dezelfde partij. Voor bedrijven in {city} en heel {province} betekent dat kortere lijnen wanneer er iets stuk is — en iemand die uw omgeving effectief kent in plaats van een ticketnummer.`,
+            `Snelheid is geen luxe maar een rankingfactor en een conversiefactor tegelijk. Wij hosten op infrastructuur die daarop afgestemd is: caching op de juiste lagen, een CDN voor statische bestanden, en servers die dicht bij uw bezoekers in {province} staan. Vanuit Kanegem (op {distance} km van {city}) beheren we die omgevingen dagelijks, met monitoring die u verwittigt voor uw klanten het merken.`,
+        ],
+        expertise: [
+            `Onze hosting is volledig beheerd. Dat betekent dat wij het besturingssysteem, de webserver, de database en de runtime up-to-date houden, SSL-certificaten automatisch vernieuwen, firewalls en toegangsregels beheren en de logs opvolgen. U hoeft zelf geen systeembeheerder in huis te hebben en krijgt geen controlepaneel waarin u zelf iets kan breken.
+
+Alles draait binnen de Europese Unie, bij datacenters die voldoen aan de gangbare normen. Dat is niet enkel een GDPR-argument: het scheelt ook latency voor uw bezoekers in {city} en omgeving. Voor klanten met specifieke eisen zetten we een dedicated omgeving op in plaats van gedeelde infrastructuur.
+
+Backups draaien dagelijks met een bewaartermijn die we op uw situatie afstemmen, en ze worden getest. Een backup die nooit teruggezet werd, is een aanname — geen garantie. Bij een incident herstellen we naar een gekozen tijdstip, meestal binnen het uur voor een standaard website.`,
+            `Monitoring loopt continu: bereikbaarheid, responstijden, schijfruimte, geheugen, SSL-vervaldata en foutpercentages. Wanneer een drempel overschreden wordt, krijgen wij een alarm — vaak voor de klant het merkt. Voor bedrijven in {province} met een webshop of portaal betekent dat minder verloren omzet door onopgemerkte storingen.
+
+We hosten uiteenlopende omgevingen: Next.js- en React-toepassingen, WordPress, webshops, Odoo-instanties, Node.js- en Python-services en de bijhorende databases. Staging-omgevingen horen daarbij, zodat updates eerst getest worden voor ze productie raken.
+
+Migreren doen we zelf en buiten de kantooruren waar dat kan. We zetten de omgeving eerst volledig op, testen ze, en pas daarna verhuizen we het domein. In de praktijk merken uw bezoekers in {city} daar niets van.`,
+            `Beveiliging is standaard onderdeel, geen optie. Servers worden gehard volgens bekende richtlijnen, onnodige diensten staan uit, toegang verloopt via sleutels met meervoudige authenticatie, en er draait bescherming tegen brute-force en bekende aanvalspatronen. Kritieke beveiligingsupdates rollen we versneld uit, met een terugvalscenario klaar.
+
+Transparantie hoort daarbij: u krijgt inzage in uptime en incidenten, en bij een storing communiceren we actief in plaats van te wachten tot u belt. Wat er gebeurd is, waarom, en wat we doen om het te vermijden — in gewone taal.
+
+De prijs is een vast maandbedrag zonder verrassingen: hosting, updates, backups, monitoring, SSL en een afgesproken hoeveelheid support. Groeit uw verkeer of uw applicatie, dan bespreken we dat vooraf in plaats van het achteraf te factureren.`,
+        ],
+        faqs: [
+            { q: 'Wat kost managed hosting in {city}?', a: 'Een standaard website of bedrijfssite hosten we vanaf ongeveer €25 per maand. Webshops en applicaties met meer verkeer of zwaardere databases liggen tussen €55 en €150 per maand. Odoo of dedicated omgevingen rekenen we op maat, altijd als vast maandbedrag.' },
+            { q: 'Waar staan de servers?', a: 'Binnen de Europese Unie, bij datacenters die aan de gangbare normen voldoen. Dat is niet alleen relevant voor GDPR, maar ook voor snelheid: kortere afstand betekent lagere latency voor uw bezoekers in {province}.' },
+            { q: 'Kunnen jullie onze bestaande website overzetten?', a: 'Ja, migratie is inbegrepen bij de opstart. We bouwen de nieuwe omgeving eerst volledig op en testen ze, en verhuizen pas daarna het domein — waar mogelijk buiten de kantooruren, zodat bezoekers er niets van merken.' },
+            { q: 'Hoe vaak worden er backups gemaakt?', a: 'Dagelijks, met een bewaartermijn afgestemd op uw situatie. Belangrijker nog: we testen het terugzetten. Bij een incident herstellen we naar een gekozen tijdstip, voor een standaard website meestal binnen het uur.' },
+            { q: 'Wat gebeurt er bij een storing buiten de kantooruren?', a: 'Monitoring draait 24/7 en stuurt automatisch een alarm bij bereikbaarheidsproblemen. Voor klanten met een verhoogde beschikbaarheidsnood voorzien we een wachtregeling met afgesproken reactietijden, vastgelegd in het contract.' },
+            { q: 'Zijn updates en beveiliging inbegrepen?', a: 'Ja. Besturingssysteem, webserver, database en runtime houden wij up-to-date, inclusief hardening en SSL-vernieuwing. Kritieke beveiligingsupdates rollen we versneld uit, met een terugvalscenario klaar.' },
+            { q: 'Kunnen jullie ook Odoo of maatwerk-applicaties hosten?', a: 'Zeker. We beheren Odoo-instanties, Node.js- en Python-services, Next.js-applicaties en de bijhorende databases, inclusief staging-omgevingen zodat updates eerst getest worden voor ze live gaan.' },
+            { q: 'Zitten we vast aan een lang contract?', a: 'Nee. We werken met een maandelijkse formule en een redelijke opzegtermijn. Wilt u ooit verhuizen, dan krijgt u uw data en configuratie mee — geen kunstmatige drempels om u binnen te houden.' },
+        ],
+        processSteps: [
+            { title: 'Analyse', description: 'We bekijken uw huidige omgeving, verkeer en vereisten en stellen de juiste formule voor.' },
+            { title: 'Opzet & migratie', description: 'De nieuwe omgeving wordt opgebouwd en getest; het domein verhuist pas als alles klopt.' },
+            { title: 'Beheer', description: 'Updates, SSL, backups en hardening lopen automatisch mee — zonder werk voor u.' },
+            { title: 'Monitoring & support', description: '24/7 bewaking, actieve communicatie bij incidenten en snel herstel wanneer nodig.' },
+        ],
+        testimonials: [
+            { quote: 'Vroeger was het altijd de vraag of het aan de website of aan de hosting lag. Nu is er één partij verantwoordelijk en zijn die discussies weg.', author: 'Zaakvoerder KMO uit {city}' },
+            { quote: 'Ze belden ons over een storing voor wij het zelf gemerkt hadden, en een halfuur later draaide alles weer. Dat is waarvoor je managed hosting neemt.', author: 'Marketingverantwoordelijke, {city}' },
+        ],
+        ctas: [
+            'Uw hosting in {city} eindelijk zorgeloos?',
+            'Vraag een vrijblijvend hostingvoorstel aan.',
+            'Laat uw huidige omgeving gratis doorlichten.',
         ],
     },
 }

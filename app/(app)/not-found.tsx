@@ -14,12 +14,14 @@ export const metadata: Metadata = {
 const SUGGESTIONS: { label: string; href: string }[] = [
     { label: 'Home', href: '/' },
     { label: 'Diensten', href: '/services' },
-    { label: 'Portfolio', href: '/portfolio' },
-    { label: 'Pricing', href: '/pricing' },
+    { label: 'Digitalisering', href: '/digitalisering' },
+    { label: 'Procesautomatisering', href: '/procesautomatisering' },
+    { label: 'Odoo implementatie', href: '/odoo-implementatie' },
+    { label: 'Cybersecurity', href: '/cybersecurity' },
+    { label: 'Hosting & beheer', href: '/webhosting' },
     { label: 'Website laten maken', href: '/website-laten-maken' },
-    { label: 'Webshop laten maken', href: '/webshop-laten-maken' },
-    { label: 'App ontwikkeling', href: '/app-ontwikkeling' },
-    { label: 'SEO-optimalisatie', href: '/seo-optimalisatie' },
+    { label: 'Regio\'s', href: '/regio' },
+    { label: 'Prijzen', href: '/pricing' },
 ]
 
 export default function NotFound() {

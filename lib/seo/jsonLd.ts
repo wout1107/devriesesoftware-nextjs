@@ -1,3 +1,6 @@
+import { services } from '@/scripts/data/services'
+import { cities } from '@/scripts/data/cities'
+
 type Faq = { question: string; answer: string }
 type Breadcrumb = { name: string; url: string }
 
@@ -84,29 +87,119 @@ export function serviceJsonLd(opts: {
     }
 }
 
+/** Service-schema voor een landelijke dienst-hub (/[service]). */
+export function serviceHubJsonLd(opts: {
+    serviceName: string
+    description: string
+    url: string
+}) {
+    return {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        '@id': `${opts.url}#service`,
+        serviceType: opts.serviceName,
+        name: opts.serviceName,
+        description: opts.description,
+        url: opts.url,
+        provider: { '@id': `${SITE_URL}/#organization` },
+        areaServed: [
+            { '@type': 'AdministrativeArea', name: 'Vlaanderen' },
+            { '@type': 'Country', name: 'België' },
+        ],
+        availableChannel: {
+            '@type': 'ServiceChannel',
+            serviceUrl: `${SITE_URL}/contact`,
+            servicePhone: COMPANY.telephone,
+        },
+    }
+}
+
 export const SOCIAL_PROFILES = [
     'https://www.facebook.com/devriesesoftware',
     'https://github.com/Wout1107',
     'https://www.linkedin.com/in/wout-devriese-a0b460273/',
 ]
 
+export const COMPANY_DESCRIPTION =
+    'Devriese Software digitaliseert en automatiseert bedrijfsprocessen voor KMO\'s in Vlaanderen: Odoo ERP, software op maat, procesautomatisering, cybersecurity, managed hosting, websites en webshops. Een team van vijf specialisten met één vast aanspreekpunt in Tielt.'
+
+export const KNOWS_ABOUT = [
+    'Digitalisering van bedrijfsprocessen',
+    'Procesautomatisering',
+    'Odoo ERP',
+    'Odoo development',
+    'Software op maat',
+    'Webapplicaties',
+    'Cybersecurity',
+    'Managed hosting',
+    'Serverbeheer',
+    'API-integraties',
+    'Webdevelopment',
+    'SEO',
+]
+
+/** Diensten als schema.org OfferCatalog — één bron van waarheid via scripts/data/services. */
+export function offerCatalogJsonLd() {
+    return {
+        '@type': 'OfferCatalog',
+        name: 'Diensten van Devriese Software',
+        itemListElement: [...services]
+            .sort((a, b) => a.order - b.order)
+            .map((s) => ({
+                '@type': 'Offer',
+                itemOffered: {
+                    '@type': 'Service',
+                    name: s.name,
+                    description: s.shortDescription,
+                    url: `${SITE_URL}/${s.slug}`,
+                    provider: { '@id': `${SITE_URL}/#organization` },
+                },
+            })),
+    }
+}
+
 export function organizationJsonLd() {
     return {
         '@context': 'https://schema.org',
-        '@type': 'Organization',
+        '@type': ['Organization', 'ProfessionalService'],
         '@id': `${SITE_URL}/#organization`,
         name: COMPANY.name,
         legalName: COMPANY.legalName,
+        description: COMPANY_DESCRIPTION,
         url: SITE_URL,
         logo: COMPANY.logo,
         image: COMPANY.logo,
         email: COMPANY.email,
         telephone: COMPANY.telephone,
         vatID: COMPANY.vatID,
+        priceRange: '€€',
+        foundingDate: '2025',
+        numberOfEmployees: { '@type': 'QuantitativeValue', value: 5 },
         address: {
             '@type': 'PostalAddress',
             ...COMPANY.address,
         },
+        geo: {
+            '@type': 'GeoCoordinates',
+            latitude: COMPANY.geo.lat,
+            longitude: COMPANY.geo.lng,
+        },
+        areaServed: [
+            { '@type': 'AdministrativeArea', name: 'Vlaanderen' },
+            ...cities.map((c) => ({ '@type': 'City', name: c.name })),
+        ],
+        knowsAbout: KNOWS_ABOUT,
+        hasOfferCatalog: offerCatalogJsonLd(),
+        contactPoint: [
+            {
+                '@type': 'ContactPoint',
+                contactType: 'customer service',
+                email: COMPANY.email,
+                telephone: COMPANY.telephone,
+                availableLanguage: ['nl', 'en'],
+                areaServed: 'BE',
+            },
+        ],
         founder: { '@type': 'Person', name: 'Wout Devriese' },
         sameAs: SOCIAL_PROFILES,
     }

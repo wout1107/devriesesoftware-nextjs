@@ -37,33 +37,63 @@ const jetbrains = JetBrains_Mono({
   variable: "--font-mono",
 });
 
+const GOOGLE_SITE_VERIFICATION = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION;
+const BING_SITE_VERIFICATION = process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION;
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://devriesesoftware.be"),
-  title: "Devriese Software - Premium Web Development voor Moderne Bedrijven",
+  // Geen title.template: de meeste pagina's zetten "| Devriese Software" zelf al in de titel.
+  title: "Devriese Software — Digitalisatie & automatisatie voor KMO's",
   description:
-    "Professionele websites, webapplicaties en mobile apps. Razendsnel, SEO-geoptimaliseerd en gebouwd met de nieuwste technologieën. Perfecte Lighthouse scores gegarandeerd.",
+    "Wij digitaliseren en automatiseren bedrijfsprocessen: Odoo ERP, software op maat, cybersecurity en managed hosting. Team van 5 specialisten uit Tielt.",
   keywords: [
-    "web development",
+    "digitalisering bedrijfsprocessen",
+    "procesautomatisering",
+    "Odoo implementatie",
+    "Odoo development",
+    "software op maat",
+    "cybersecurity KMO",
+    "managed hosting",
+    "serverbeheer",
+    "webapplicatie laten maken",
     "website laten maken",
-    "webshop",
-    "mobile app",
-    "React",
-    "Next.js",
-    "Strapi CMS",
-    "België",
+    "Vlaanderen",
+    "Tielt",
   ],
-  authors: [{ name: "Wout Devriese" }],
+  authors: [{ name: "Devriese Software" }],
   creator: "Devriese Software",
   publisher: "Devriese Software",
-  robots: "index, follow",
+  applicationName: "Devriese Software",
+  category: "technology",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  ...(GOOGLE_SITE_VERIFICATION || BING_SITE_VERIFICATION
+    ? {
+        verification: {
+          ...(GOOGLE_SITE_VERIFICATION ? { google: GOOGLE_SITE_VERIFICATION } : {}),
+          ...(BING_SITE_VERIFICATION
+            ? { other: { "msvalidate.01": BING_SITE_VERIFICATION } }
+            : {}),
+        },
+      }
+    : {}),
   openGraph: {
     type: "website",
     locale: "nl_BE",
     url: "https://devriesesoftware.be",
     siteName: "Devriese Software",
-    title: "Devriese Software - Premium Web Development",
+    title: "Devriese Software — Digitalisatie & automatisatie voor KMO's",
     description:
-      "Professionele websites en webapplicaties met perfecte performance.",
+      "Odoo ERP, software op maat, procesautomatisering, cybersecurity en managed hosting. Eén aanspreekpunt, een team van vijf.",
     images: [
       {
         url: "/assets/devriesesoftware.webp",
@@ -75,9 +105,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Devriese Software - Premium Web Development",
+    title: "Devriese Software — Digitalisatie & automatisatie voor KMO's",
     description:
-      "Professionele websites en webapplicaties met perfecte performance.",
+      "Odoo ERP, software op maat, procesautomatisering, cybersecurity en managed hosting uit Tielt.",
     images: ["/assets/devriesesoftware.webp"],
   },
 };

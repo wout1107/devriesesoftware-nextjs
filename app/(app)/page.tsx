@@ -4,9 +4,9 @@ import Link from "next/link";
 import "./home.css";
 
 export const metadata: Metadata = {
-  title: "Devriese Software — Premium webdevelopment voor moderne bedrijven",
+  title: "Devriese Software — Digitalisatie & automatisatie voor KMO's",
   description:
-    "Jouw merk. Onze code. Perfecte balans. Websites, webshops, mobile apps en software op maat uit Tielt — razendsnel, vindbaar en volledig van jou.",
+    "Wij digitaliseren en automatiseren bedrijfsprocessen: Odoo ERP, software op maat, hosting en cybersecurity. Team van 5 specialisten uit Tielt.",
   alternates: { canonical: "https://devriesesoftware.be" },
 };
 
@@ -26,12 +26,13 @@ function Grain({ id, opacity, blend, freq = "0.8" }: { id: string; opacity: numb
 }
 
 const SERVICES = [
-  { n: "01", t: "Websites", d: "Professionele websites die je bedrijf online laten stralen — snel, vindbaar en eenvoudig te beheren.", f: ["Responsive op elk toestel", "Vindbaar in Google (SEO)", "Razendsnelle laadtijden"] },
-  { n: "02", t: "Webshops", d: "Online verkopen? Wij bouwen een webshop die converteert — met betaling, productbeheer en facturen.", f: ["Volledig betaalsysteem", "Automatische facturen", "Mobiel-vriendelijk"], accent: true },
-  { n: "03", t: "Odoo development", d: "Odoo ERP op maat van jouw bedrijf — implementatie, maatwerk modules en koppelingen met je bestaande tools.", f: ["Implementatie & configuratie", "Maatwerk modules", "API-koppelingen"] },
-  { n: "04", t: "Mobile apps", d: "Apps voor iPhone en Android die je klanten elke dag gebruiken — met push, offline en app store-publicatie.", f: ["iOS & Android", "Push notificaties", "Offline functionaliteit"] },
-  { n: "05", t: "Web applicaties", d: "Maatwerk systemen die je bedrijfsprocessen automatiseren — met gebruikersbeheer, rapportages en koppelingen.", f: ["Procesautomatisering", "Rapportages & analytics", "API-koppelingen"] },
-  { n: "06", t: "Onderhoud & support", d: "Zorgeloos digitaal: wij houden alles up-to-date, veilig en snel — met monitoring en backups.", f: ["Updates & beveiliging", "Performance monitoring", "Technische support"] },
+  { n: "01", t: "Digitalisering", d: "Van papier en Excel naar één digitaal systeem waarin offertes, planning, dossiers en facturatie samenkomen.", f: ["Procesanalyse op de werkvloer", "Papierloos werken", "Opleiding inbegrepen"] },
+  { n: "02", t: "Procesautomatisering", d: "Repetitief werk laten verdwijnen: systemen die met elkaar praten, documenten die zichzelf maken.", f: ["API-koppelingen", "Automatische documenten", "Terugverdientijd vooraf"], accent: true },
+  { n: "03", t: "Odoo ERP", d: "Implementatie én maatwerk. Eén systeem voor CRM, verkoop, voorraad, facturatie en boekhouding.", f: ["Implementatie & migratie", "Maatwerk modules (Python & OWL)", "Opleiding & support"] },
+  { n: "04", t: "Software op maat", d: "Wanneer geen enkel standaardpakket past: bespoke applicaties, portalen en dashboards die exact jouw proces volgen.", f: ["100% op jouw workflow", "Rapportages & analytics", "Code blijft van jou"] },
+  { n: "05", t: "Cybersecurity", d: "Security audit, hardening, geteste backups en monitoring. Concrete maatregelen, geen angstverkoop.", f: ["Security audit", "MFA & hardening", "24/7 monitoring"] },
+  { n: "06", t: "Hosting & beheer", d: "Managed hosting op Europese servers — updates, SSL, backups en monitoring volledig door ons beheerd.", f: ["EU-datacenters (GDPR)", "99,9% uptime", "Dagelijkse backups"] },
+  { n: "07", t: "Websites & webshops", d: "Ook je online aanwezigheid zit bij ons goed: snelle, vindbare sites en webshops die converteren.", f: ["Vindbaar in Google (SEO)", "Volledig betaalsysteem", "Eenvoudig te beheren"] },
 ];
 
 const PROJECTS = [
@@ -41,8 +42,8 @@ const PROJECTS = [
   { n: "04", cat: "Ambacht · industrie", t: "Verwilst Laswerken", d: "Een krachtige bedrijfssite voor een laswerkbedrijf — robuust, helder en met een duidelijke offerte-flow.", img: "/assets/verwilstlaswerken.webp", tags: ["Next.js", "SEO", "Contactflow"], flip: true },
 ];
 
-const TECH = ["React", "Next.js", "React Native", "Node.js", "Odoo", "Python", "Strapi", "Nginx", "Cloudflare", "TypeScript"];
-const MANIFESTO = "We bouwen digitale producten die snel laden, scherp ontworpen zijn en volledig van jou.".split(" ");
+const TECH = ["Odoo", "Python", "PostgreSQL", "Node.js", "Next.js", "React", "Docker", "Linux", "Cloudflare", "TypeScript"];
+const MANIFESTO = "We digitaliseren en automatiseren wat je bedrijf vertraagt, tot de techniek meewerkt in plaats van tegenwerkt.".split(" ");
 const MANIFESTO_MUTED = "Geen sjablonen — enkel maatwerk.".split(" ");
 
 export default function HomePage() {
@@ -58,21 +59,21 @@ export default function HomePage() {
           <div className="dc-hero-copy">
             <div data-hero-eyebrow className="dc-eyebrow">
               <span className="dc-eyebrow-line" />
-              Premium web development · sinds 2025
+              Digitalisatie &amp; automatisatie · sinds 2025
             </div>
             <h1 className="dc-hero-title">
-              <span data-hero-line className="dc-hero-mask"><span>Voor moderne bedrijven</span></span>
-              <span data-hero-line className="dc-hero-mask"><span>en <span className="dc-orange">ambitieuze starters.</span></span></span>
+              <span data-hero-line className="dc-hero-mask"><span>Digitaliseer en automatiseer</span></span>
+              <span data-hero-line className="dc-hero-mask"><span>wat je bedrijf <span className="dc-orange">vertraagt.</span></span></span>
             </h1>
-            <p data-hero-sub className="dc-hero-sub">Jouw merk. Onze code. <em>Perfecte balans.</em></p>
+            <p data-hero-sub className="dc-hero-sub">Minder handwerk. Meer overzicht. <em>Techniek die meewerkt.</em></p>
             <div data-hero-cta className="dc-hero-cta">
-              <Link href="/contact" className="dc-btn dc-btn-primary">Start je project <span aria-hidden="true">→</span></Link>
-              <a href="#portfolio" data-scrollto="#portfolio" className="dc-btn dc-btn-ghost">Bekijk werk</a>
+              <Link href="/contact" className="dc-btn dc-btn-primary">Plan een procesanalyse <span aria-hidden="true">→</span></Link>
+              <a href="#diensten" data-scrollto="#diensten" className="dc-btn dc-btn-ghost">Bekijk diensten</a>
             </div>
             <div className="dc-hero-stats">
-              <div><div className="dc-stat-n">5.0</div><div className="dc-stat-l">Google reviews</div></div>
+              <div><div className="dc-stat-n">5</div><div className="dc-stat-l">specialisten in het team</div></div>
               <div className="dc-stat-div" />
-              <div><div className="dc-stat-n">7</div><div className="dc-stat-l">kerndiensten</div></div>
+              <div><div className="dc-stat-n">5.0</div><div className="dc-stat-l">Google reviews</div></div>
               <div className="dc-stat-div" />
               <div><div className="dc-stat-n">100<span className="dc-orange">%</span></div><div className="dc-stat-l">maatwerk</div></div>
             </div>
@@ -117,8 +118,8 @@ export default function HomePage() {
           <div data-htrack className="dc-htrack">
             <div className="dc-hintro">
               <div className="dc-kicker dc-kicker-sage">Onze diensten</div>
-              <h2 className="dc-h2-light">Alles wat je<br />digitaal nodig hebt.</h2>
-              <p className="dc-hintro-p">Van website tot maatwerk software. Scroll horizontaal door wat we bouwen.</p>
+              <h2 className="dc-h2-light">Van proces<br />tot productie.</h2>
+              <p className="dc-hintro-p">Digitalisering, automatisatie, ERP, security en hosting — onder één dak. Scroll horizontaal door wat we doen.</p>
               <div className="dc-drag-hint">Sleep / scroll <span aria-hidden="true">→</span></div>
               <Link href="/services" className="dc-btn dc-btn-outline-light">Alle diensten in detail <span aria-hidden="true">→</span></Link>
             </div>
@@ -136,9 +137,9 @@ export default function HomePage() {
 
             <div className="dc-svc-card dc-svc-card-cta">
               <div>
-                <div className="dc-svc-n">06</div>
+                <div className="dc-svc-n">08</div>
                 <h3 className="dc-svc-t">Digitaal advies</h3>
-                <p className="dc-svc-d">Niet zeker wat je nodig hebt? Wij denken mee — van haalbaarheid tot strategisch plan en roadmap.</p>
+                <p className="dc-svc-d">Niet zeker waar te beginnen? Wij lopen je processen door en tonen waar de grootste winst zit — voor er iets gebouwd wordt.</p>
               </div>
               <Link href="/contact" className="dc-btn dc-btn-primary dc-svc-cta-btn">Plan een gesprek <span aria-hidden="true">→</span></Link>
             </div>
@@ -185,12 +186,12 @@ export default function HomePage() {
           <div data-reveal>
             <div className="dc-kicker dc-kicker-sage">Onder de motorkap</div>
             <h2 className="dc-h2-light">Gebouwd om te <span className="dc-orange">presteren.</span></h2>
-            <p className="dc-cap-p">Moderne stack, edge-hosting en obsessie voor snelheid. Je site scoort niet alleen mooi — hij voelt ook zo.</p>
+            <p className="dc-cap-p">Moderne stack, hosting in EU-datacenters en monitoring die draait terwijl jij slaapt. Wij beheren de servers waarop we bouwen — één partij verantwoordelijk voor code én infrastructuur.</p>
             <div className="dc-cap-stats">
-              <div><div className="dc-cap-n dc-orange">100</div><div className="dc-cap-l">Lighthouse-score</div></div>
-              <div><div className="dc-cap-n">0.42s</div><div className="dc-cap-l">deploy-tijd</div></div>
+              <div><div className="dc-cap-n dc-orange">5</div><div className="dc-cap-l">specialisten in het team</div></div>
               <div><div className="dc-cap-n">99.9%</div><div className="dc-cap-l">uptime</div></div>
-              <div><div className="dc-cap-n">∞</div><div className="dc-cap-l">schaalbaar via edge</div></div>
+              <div><div className="dc-cap-n">24/7</div><div className="dc-cap-l">monitoring</div></div>
+              <div><div className="dc-cap-n">EU</div><div className="dc-cap-l">datacenters, GDPR-proof</div></div>
             </div>
           </div>
 
@@ -200,15 +201,15 @@ export default function HomePage() {
                 <span className="dc-dot" style={{ background: "#ff6b00" }} />
                 <span className="dc-dot" style={{ background: "#cbb86a" }} />
                 <span className="dc-dot" style={{ background: "#9fb39a" }} />
-                <span className="dc-term-path">~/devriese — deploy</span>
+                <span className="dc-term-path">~/devriese — automation</span>
               </div>
               <div className="dc-term-body">
-                <div className="dc-term-sage"><span className="dc-orange">$</span> devriese build --prod</div>
-                <div className="dc-term-green">✓ bundling · tree-shaking · ssr</div>
-                <div className="dc-term-green">✓ lighthouse <span className="dc-term-white">100 / 100 / 100 / 100</span></div>
-                <div className="dc-term-green">✓ edge cache · cloudflare</div>
-                <div className="dc-term-sage" style={{ marginTop: "8px" }}><span className="dc-orange">$</span> devriese deploy</div>
-                <div className="dc-term-white">● live in <span className="dc-orange">0.42s</span><span className="dc-caret" /></div>
+                <div className="dc-term-sage"><span className="dc-orange">$</span> devriese sync --orders</div>
+                <div className="dc-term-green">✓ webshop → odoo <span className="dc-term-white">142 orders</span></div>
+                <div className="dc-term-green">✓ facturen gegenereerd · peppol verstuurd</div>
+                <div className="dc-term-green">✓ boekhouding bijgewerkt · 0 fouten</div>
+                <div className="dc-term-sage" style={{ marginTop: "8px" }}><span className="dc-orange">$</span> devriese report --saved</div>
+                <div className="dc-term-white">● <span className="dc-orange">11u</span> handwerk bespaard deze maand<span className="dc-caret" /></div>
               </div>
             </div>
           </div>
@@ -256,9 +257,9 @@ export default function HomePage() {
           </div>
           <div data-reveal>
             <div className="dc-kicker dc-kicker-sage">Over Devriese Software</div>
-            <h2 className="dc-h2-light">Eén aanspreekpunt,<br />van idee tot live.</h2>
-            <p className="dc-over-p">Achter Devriese Software staat Wout Devriese — developer met oog voor detail. Geen ruis, geen tussenpersonen: je werkt rechtstreeks met de persoon die je project bouwt.</p>
-            <p className="dc-over-p">Korte lijnen, eerlijke prijzen en techniek die jaren meegaat. Dat is de balans tussen jouw merk en onze code.</p>
+            <h2 className="dc-h2-light">Eén aanspreekpunt,<br />een team van vijf.</h2>
+            <p className="dc-over-p">Je praat altijd met Wout Devriese, founder en je vaste contactpersoon in België. Achter hem staat een vast ontwikkelteam van vijf mensen — samen goed voor ERP, backend, frontend, automatisatie en infrastructuur.</p>
+            <p className="dc-over-p">Dat betekent capaciteit zonder de ruis van een groot bureau: meerdere trajecten tegelijk, korte lijnen, eerlijke prijzen en techniek die jaren meegaat.</p>
             <Link href="/over-ons" className="dc-btn dc-btn-outline-light" style={{ marginTop: "10px" }}>Meer over ons <span aria-hidden="true">→</span></Link>
           </div>
         </div>

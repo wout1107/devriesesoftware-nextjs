@@ -82,6 +82,64 @@
 .dc-srow-feats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 28px; }
 .dc-feat { display: flex; gap: 11px; align-items: flex-start; font-size: 15.5px; color: #46504a; }
 .dc-feat span { color: #ff6b00; font-weight: 700; }
+.dc-srow-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  font-size: 15.5px;
+  font-weight: 600;
+  color: #2e3126;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(46, 49, 38, 0.28);
+  padding-bottom: 3px;
+  transition: color 0.22s ease, border-color 0.22s ease, gap 0.22s ease;
+}
+.dc-srow-link:hover { color: #ff6b00; border-color: #ff6b00; gap: 12px; }
+
+/* ---- Kerndiensten richtprijzen ---- */
+.dc-price-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: clamp(16px, 2vw, 24px);
+}
+.dc-price-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #e4ded2;
+  border-radius: 18px;
+  padding: 30px 28px 28px;
+}
+.dc-price-t {
+  font-family: var(--font-heading), "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  color: #2e3126;
+  margin: 0 0 14px;
+}
+.dc-price-amount {
+  font-family: var(--font-heading), "Poppins", sans-serif;
+  font-weight: 800;
+  font-size: clamp(28px, 3vw, 34px);
+  color: #ff6b00;
+  line-height: 1.1;
+}
+.dc-price-unit {
+  font-size: 12.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #9a9183;
+  font-weight: 700;
+  margin: 6px 0 18px;
+}
+.dc-price-p {
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: #5a6358;
+  margin: 0 0 20px;
+}
+.dc-price-card .dc-srow-link { margin-top: auto; padding-top: 22px; align-self: flex-start; }
 
 /* ---- Process / steps grid ---- */
 .dc-sec-head-center { text-align: center; margin-bottom: clamp(44px, 6vw, 72px); }

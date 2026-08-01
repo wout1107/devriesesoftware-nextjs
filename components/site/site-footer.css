@@ -12,7 +12,7 @@
 }
 .dc-footer-grid {
   display: grid;
-  grid-template-columns: minmax(240px, 1.7fr) repeat(3, minmax(140px, 1fr));
+  grid-template-columns: minmax(230px, 1.6fr) repeat(4, minmax(132px, 1fr));
   gap: clamp(30px, 4vw, 56px);
   margin-bottom: clamp(44px, 5vw, 60px);
 }

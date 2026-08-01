@@ -8,13 +8,13 @@ import "../sub.css";
 export const metadata: Metadata = {
   title: "Contact — laten we je project bespreken | Devriese Software",
   description:
-    "Een eenvoudige website of een complexe webapplicatie — neem contact op met Devriese Software. Antwoord binnen 24 uur, altijd vrijblijvend.",
+    "Een digitaliseringstraject, een Odoo-vraag of een website — neem contact op met Devriese Software. Antwoord binnen 24 uur, altijd vrijblijvend.",
   alternates: { canonical: "https://devriesesoftware.be/contact" },
 };
 
 const BENEFITS = [
   { tag: "24u", t: "Snelle reactie", p: "Antwoord binnen 24 uur" },
-  { dot: true, t: "Persoonlijk contact", p: "Direct met de developer" },
+  { dot: true, t: "Eén aanspreekpunt", p: "Een team van 5 erachter" },
   { sq: true, t: "Vrijblijvend", p: "Gratis advies, geen verplichtingen" },
 ];
 
@@ -31,7 +31,7 @@ export default function ContactPage() {
             <span data-hero-line className="dc-hero-mask"><span>Laten we je project</span></span>
             <span data-hero-line className="dc-hero-mask"><span><span className="dc-orange">bespreken.</span></span></span>
           </h1>
-          <p data-hero-sub className="dc-lead" style={{ margin: 0, maxWidth: "56ch" }}>Een eenvoudige website of een complexe webapplicatie — ik help je graag verder. Antwoord binnen 24 uur, altijd vrijblijvend.</p>
+          <p data-hero-sub className="dc-lead" style={{ margin: 0, maxWidth: "58ch" }}>Een proces dat beter kan, een Odoo-vraag of gewoon een website — we helpen je graag verder. Antwoord binnen 24 uur, altijd vrijblijvend.</p>
         </div>
       </section>
 

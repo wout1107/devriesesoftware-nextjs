@@ -7,9 +7,6 @@ import {
     ArrowRight,
     MapPin,
     CheckCircle2,
-    Zap,
-    Smartphone,
-    Shield,
     Phone,
     Mail,
     Quote,
@@ -17,6 +14,7 @@ import {
 import FadeUp from '@/components/animations/FadeUp'
 import StaggerGroup from '@/components/animations/StaggerGroup'
 import Breadcrumbs from '@/components/seo/Breadcrumbs'
+import ServiceIcon from '@/components/seo/ServiceIcon'
 import FaqAccordion from '@/components/seo/FaqAccordion'
 import RelatedGrid from '@/components/seo/RelatedGrid'
 import {
@@ -158,6 +156,17 @@ export default async function ServiceCityPage({ params }: PageProps) {
     const provinceLabel = PROVINCE_LABELS[cty.province as string] || cty.province
     const cityInfo = getCityContent(cty.slug)
 
+    // De drie kaarten onder de expertise-tekst komen uit de dienst zelf, zodat
+    // een security- of hostingpagina geen website-USP's toont.
+    const highlights: { title: string; description: string; icon?: string }[] =
+        Array.isArray(svc.features) && svc.features.length > 0
+            ? svc.features.slice(0, 3)
+            : [
+                  { title: 'Vaste prijzen', description: 'U weet vooraf wat het kost, per fase vastgelegd.', icon: 'CheckCircle2' },
+                  { title: 'Eén aanspreekpunt', description: 'Direct contact met wie uw dossier opvolgt, geen ticketsysteem.', icon: 'Users' },
+                  { title: 'Support na oplevering', description: 'We blijven bereikbaar voor onderhoud en vragen.', icon: 'LifeBuoy' },
+              ]
+
     const localBusiness = localBusinessJsonLd({
         serviceName: svc.shortLabel,
         cityName: cty.name,
@@ -240,21 +249,14 @@ export default async function ServiceCityPage({ params }: PageProps) {
                     </FadeUp>
                     <div className="seo__divider-lg" />
                     <StaggerGroup className="seo__grid seo__grid--3">
-                        <FeatureCard
-                            icon={<Zap size={26} />}
-                            title="Snelheid"
-                            description="Lighthouse 95+ score. Core Web Vitals consequent groen."
-                        />
-                        <FeatureCard
-                            icon={<Smartphone size={26} />}
-                            title="Mobile First"
-                            description="Perfect op smartphone, tablet en desktop — getest op echte toestellen."
-                        />
-                        <FeatureCard
-                            icon={<Shield size={26} />}
-                            title="Veiligheid"
-                            description="HTTPS, hardening, automatische backups en monitoring."
-                        />
+                        {highlights.map((f: any, i: number) => (
+                            <FeatureCard
+                                key={i}
+                                icon={<ServiceIcon name={f.icon} />}
+                                title={f.title}
+                                description={f.description}
+                            />
+                        ))}
                     </StaggerGroup>
                 </div>
             </section>
@@ -374,10 +376,9 @@ export default async function ServiceCityPage({ params }: PageProps) {
                         <FadeUp delay={0.15}>
                             <p className="seo__body">
                                 Het lokale ondernemersweefsel — {cityInfo.economy.toLowerCase()} — vraagt
-                                om een website die snel laadt, vlot gevonden wordt in Google en
-                                vertrouwen wekt bij wie in {cty.name} en omgeving zoekt. Daar bouwen
-                                we als lokale partner ({cty.distanceFromKanegem} km van Kanegem)
-                                jouw {svc.shortLabel.toLowerCase()} op af.
+                                om oplossingen die tijd besparen en betrouwbaar draaien, dag na dag.
+                                Daar stemmen we als lokale partner ({cty.distanceFromKanegem} km van
+                                Kanegem) onze aanpak voor {svc.shortLabel.toLowerCase()} in {cty.name} op af.
                             </p>
                         </FadeUp>
                         {cityInfo.knownFor.length > 0 && (

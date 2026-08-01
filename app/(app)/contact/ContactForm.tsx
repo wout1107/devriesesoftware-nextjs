@@ -30,8 +30,8 @@ export default function ContactForm() {
 
   return (
     <form className="dc-form" onSubmit={onSubmit}>
-      <h2>Vertel me over je project</h2>
-      <p className="dc-form-sub">Vul het formulier in en ik neem zo snel mogelijk contact met je op.</p>
+      <h2>Vertel ons over je project</h2>
+      <p className="dc-form-sub">Vul het formulier in en we nemen zo snel mogelijk contact met je op.</p>
 
       <div className="dc-field dc-row2">
         <div className="dc-field" style={{ margin: 0 }}>
@@ -65,11 +65,17 @@ export default function ContactForm() {
           <label htmlFor="projecttype">Type project *</label>
           <select className="dc-select" id="projecttype" name="projecttype" required defaultValue="">
             <option value="" disabled>Selecteer een optie</option>
+            <option value="digitalisering">Digitalisering van processen</option>
+            <option value="automatisering">Procesautomatisering / koppelingen</option>
+            <option value="odoo-implementatie">Odoo implementatie</option>
+            <option value="odoo-development">Odoo maatwerk</option>
+            <option value="software">Software op maat</option>
+            <option value="webapp">Web applicatie</option>
+            <option value="cybersecurity">Cybersecurity / audit</option>
+            <option value="hosting">Hosting &amp; serverbeheer</option>
             <option value="website">Website</option>
             <option value="webshop">Webshop</option>
-            <option value="webapp">Web applicatie</option>
             <option value="mobile">Mobile app</option>
-            <option value="redesign">Website redesign</option>
             <option value="onderhoud">Onderhoud</option>
             <option value="anders">Anders</option>
           </select>
@@ -90,7 +96,7 @@ export default function ContactForm() {
 
       <div className="dc-field">
         <label htmlFor="bericht">Projectomschrijving *</label>
-        <textarea className="dc-textarea" id="bericht" name="bericht" required rows={5} placeholder="Vertel me meer over je project, doelen en wensen..." />
+        <textarea className="dc-textarea" id="bericht" name="bericht" required rows={5} placeholder="Vertel ons meer over je project, doelen en wensen..." />
       </div>
 
       <label style={{ display: "flex", gap: "11px", alignItems: "flex-start", fontSize: "14px", lineHeight: 1.5, color: "#5a6358", cursor: "pointer", marginBottom: "4px" }}>
@@ -103,7 +109,7 @@ export default function ContactForm() {
         <span>{status === "sending" ? "Versturen…" : "Verstuur bericht"}</span> <span aria-hidden="true">→</span>
       </button>
 
-      {status === "ok" && <div className="dc-form-status ok">Bedankt! Je bericht is verstuurd — ik neem binnen 24 uur contact op.</div>}
+      {status === "ok" && <div className="dc-form-status ok">Bedankt! Je bericht is verstuurd — we nemen binnen 24 uur contact op.</div>}
       {status === "err" && <div className="dc-form-status err">Er ging iets mis. Mail gerust rechtstreeks naar info@devriesesoftware.be.</div>}
     </form>
   );

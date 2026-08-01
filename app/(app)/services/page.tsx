@@ -5,29 +5,31 @@ import "../home.css";
 import "../sub.css";
 
 export const metadata: Metadata = {
-  title: "Diensten — websites, webshops, apps, Odoo & software op maat | Devriese Software",
+  title: "Diensten — automatisatie, Odoo & software | Devriese Software",
   description:
-    "Eén partner voor je volledige digitale aanwezigheid: websites, webshops, mobile apps, web applicaties, Odoo development, onderhoud en digitaal advies. Van idee tot live.",
+    "Eén partner voor digitalisering en automatisatie van je bedrijfsprocessen: Odoo ERP, software op maat, cybersecurity, managed hosting, websites en webshops.",
   alternates: { canonical: "https://devriesesoftware.be/services" },
 };
 
 const SERVICES = [
-  { n: "01", t: "Websites", p: "Professionele websites die je bedrijf online laten stralen — snel, vindbaar en eenvoudig te beheren.", f: ["Responsive op elk toestel", "Vindbaar in Google (SEO)", "Razendsnelle laadtijden", "Eenvoudig te onderhouden"] },
-  { n: "02", t: "Webshops", p: "Online verkopen? Wij bouwen een webshop die converteert — met betaling, productbeheer en automatische facturen.", f: ["Volledig betaalsysteem", "Productbeheer", "Automatische facturen", "Mobiel-vriendelijk"] },
-  { n: "03", t: "Odoo development", p: "Odoo ERP dat werkt zoals jouw bedrijf werkt — van implementatie en configuratie tot maatwerk modules en integraties.", f: ["Implementatie & configuratie", "Maatwerk modules (Python & OWL)", "API-koppelingen & migraties", "Opleiding & support"] },
-  { n: "04", t: "Mobile apps", p: "Apps voor iPhone en Android die je klanten elke dag gebruiken — met push, offline gebruik en publicatie in de stores.", f: ["iOS & Android", "Push notificaties", "Offline functionaliteit", "App Store publicatie"] },
-  { n: "05", t: "Web applicaties", p: "Maatwerk systemen die je bedrijfsprocessen automatiseren — met gebruikersbeheer, rapportages en koppelingen.", f: ["Procesautomatisering", "Gebruikersbeheer", "Rapportages & analytics", "API-koppelingen"] },
-  { n: "06", t: "Onderhoud & support", p: "Zorgeloos digitaal: wij houden alles up-to-date, veilig en snel — met monitoring, backups en support wanneer je het nodig hebt.", f: ["Updates & beveiliging", "Backups", "Performance monitoring", "Technische support"] },
-  { n: "07", t: "Digitaal advies", p: "Niet zeker wat je nodig hebt? Wij denken mee — van haalbaarheid en strategie tot een concrete roadmap.", f: ["Gratis adviesgesprek", "Haalbaarheidsstudie", "Strategisch plan", "Implementatie-roadmap"] },
+  { n: "01", t: "Digitalisering", p: "Van papier en Excel naar één digitaal systeem. We brengen eerst je processen in kaart, schrappen wat overbodig is en bouwen daarna pas.", f: ["Procesanalyse op de werkvloer", "Papierloze documenten & handtekeningen", "Eén bron van waarheid", "Opleiding per rol inbegrepen"], href: "/digitalisering" },
+  { n: "02", t: "Procesautomatisering", p: "Elke keer dat iemand data overtypt, betaal je twee keer. Wij koppelen systemen en automatiseren workflows — met de terugverdientijd vooraf berekend.", f: ["API-koppelingen tussen systemen", "Automatische documenten & mails", "Rapporten die zichzelf versturen", "Logging en foutafhandeling"], href: "/procesautomatisering" },
+  { n: "03", t: "Odoo implementatie", p: "CRM, verkoop, voorraad, facturatie en boekhouding in één ERP. Gefaseerd ingevoerd, met je data netjes gemigreerd en je team opgeleid.", f: ["Procesanalyse & configuratie", "Datamigratie met validatie", "Belgische BTW & boekhouding", "Opleiding en nazorg"], href: "/odoo-implementatie" },
+  { n: "04", t: "Odoo development", p: "Maatwerk modules, koppelingen en aanpassingen in Python en OWL — netjes gebouwd zodat je Odoo upgradebaar blijft.", f: ["Maatwerk modules", "API-integraties", "Upgrade-proof code", "Overname van bestaand maatwerk"], href: "/odoo-development" },
+  { n: "05", t: "Software op maat", p: "Wanneer geen enkel standaardpakket past: applicaties, portalen en dashboards die exact jouw workflow volgen. De code blijft van jou.", f: ["100% op jouw proces", "Gebruikers- en rolbeheer", "Rapportages & analytics", "Koppelingen met bestaande systemen"], href: "/software-op-maat" },
+  { n: "06", t: "Cybersecurity", p: "Security audit, hardening, geteste backups en monitoring. Concrete maatregelen op maat van een KMO — NIS2- en GDPR-bewust.", f: ["Security audit met prioriteiten", "MFA, patching & hardening", "Backups die écht terugzetten", "24/7 monitoring & incidentplan"], href: "/cybersecurity" },
+  { n: "07", t: "Hosting & serverbeheer", p: "Managed hosting op Europese servers. Updates, SSL, backups en monitoring nemen wij over — één partij verantwoordelijk voor code én server.", f: ["EU-datacenters, GDPR-conform", "99,9% uptime met monitoring", "Dagelijkse, geteste backups", "Odoo, webshops & applicaties"], href: "/webhosting" },
+  { n: "08", t: "Websites & webshops", p: "Ook je online aanwezigheid zit bij ons goed: snelle, vindbare websites en webshops die converteren en eenvoudig te beheren zijn.", f: ["Vindbaar in Google (SEO)", "Volledig betaalsysteem", "Eigen CMS", "Razendsnelle laadtijden"], href: "/website-laten-maken" },
+  { n: "09", t: "Digitaal advies", p: "Niet zeker waar te beginnen? Wij lopen je processen door en tonen waar de grootste winst zit — voor er één regel code geschreven wordt.", f: ["Gratis adviesgesprek", "Procesanalyse", "Businesscase met terugverdientijd", "Concrete roadmap"] },
 ];
 
 const PROCESS = [
-  { n: "1", t: "Kennismaking", p: "We bespreken je wensen, doelen en budget in een vrijblijvend gesprek." },
-  { n: "2", t: "Plan & offerte", p: "Een duidelijk plan met vaste prijzen — geen verrassingen achteraf." },
-  { n: "3", t: "Ontwerp", p: "Een design dat perfect bij je merk en doelgroep past." },
-  { n: "4", t: "Bouwen", p: "Je project wordt gebouwd met de nieuwste, betrouwbare technologie." },
-  { n: "5", t: "Testen", p: "Uitgebreide tests zorgen dat alles vlekkeloos werkt." },
-  { n: "6", t: "Live!", p: "Je project gaat live, met een vlotte overdracht en nazorg.", accent: true },
+  { n: "1", t: "Procesanalyse", p: "We volgen je werking op de werkvloer en meten waar tijd en informatie verloren gaan." },
+  { n: "2", t: "Plan & offerte", p: "Een gefaseerd plan met vaste prijzen per fase — en waar mogelijk de verwachte tijdswinst." },
+  { n: "3", t: "Ontwerp", p: "We leggen processen, datastructuur en schermen vast voor er gebouwd wordt." },
+  { n: "4", t: "Bouwen", p: "In korte iteraties, met werkende versies op een testomgeving die je zelf kan uitproberen." },
+  { n: "5", t: "Testen & migreren", p: "Volledige tests en een gecontroleerde datamigratie met validatie door je eigen mensen." },
+  { n: "6", t: "Live & opvolging", p: "Gefaseerde go-live, opleiding per rol en actieve opvolging van het resultaat.", accent: true },
 ];
 
 export default function ServicesPage() {
@@ -40,10 +42,10 @@ export default function ServicesPage() {
         <div className="dc-subhero-inner">
           <div data-hero-eyebrow className="dc-eyebrow"><span className="dc-eyebrow-line" /> Onze diensten</div>
           <h1 className="dc-h1">
-            <span data-hero-line className="dc-hero-mask"><span>Van idee tot live —</span></span>
+            <span data-hero-line className="dc-hero-mask"><span>Van proces tot productie —</span></span>
             <span data-hero-line className="dc-hero-mask"><span>alles <span className="dc-orange">in eigen hand.</span></span></span>
           </h1>
-          <p data-hero-sub className="dc-lead">Eén partner voor je volledige digitale aanwezigheid. Van een snelle website tot maatwerk software — doordacht gebouwd en gemaakt om mee te groeien.</p>
+          <p data-hero-sub className="dc-lead">Eén partner voor de digitalisering en automatisatie van je bedrijf. Van procesanalyse en Odoo tot software op maat, security en hosting — met een team van vijf specialisten achter één aanspreekpunt.</p>
           <div data-hero-cta className="dc-hero-cta">
             <Link href="/contact" className="dc-btn dc-btn-primary">Plan een gesprek <span aria-hidden="true">→</span></Link>
             <Link href="/portfolio" className="dc-btn dc-btn-ghost">Bekijk werk</Link>
@@ -64,6 +66,11 @@ export default function ServicesPage() {
                 <div className="dc-srow-feats">
                   {s.f.map((f) => <div key={f} className="dc-feat"><span>✓</span> {f}</div>)}
                 </div>
+                {s.href && (
+                  <Link href={s.href} className="dc-srow-link">
+                    Meer over {s.t.toLowerCase()} <span aria-hidden="true">→</span>
+                  </Link>
+                )}
               </div>
             </div>
           ))}

@@ -160,12 +160,12 @@ export default function SiteChrome() {
               <div className="dc-meta-val">Tielt · heel Vlaanderen</div>
             </div>
             <div data-overlay-meta>
-              <div className="dc-meta-label">Reviews</div>
-              <div className="dc-meta-val">5.0 ★ op Google</div>
+              <div className="dc-meta-label">Team</div>
+              <div className="dc-meta-val">5 specialisten</div>
             </div>
             <div data-overlay-meta>
-              <div className="dc-meta-label">Sinds</div>
-              <div className="dc-meta-val">2025</div>
+              <div className="dc-meta-label">Reviews</div>
+              <div className="dc-meta-val">5.0 ★ op Google</div>
             </div>
             <Link href="/contact" data-overlay-meta className="dc-meta-cta" onClick={() => setOpen(false)}>
               Start je project <span aria-hidden="true">→</span>

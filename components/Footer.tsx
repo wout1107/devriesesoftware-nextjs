@@ -69,7 +69,7 @@ export default function Footer() {
           </div>
 
           <div className="footer-col footer-regions-col">
-            <h4 className="footer-subtitle">Populaire regio's</h4>
+            <h4 className="footer-subtitle">Populaire regio&apos;s</h4>
             <ul className="footer-links footer-regions-list">
               <li><Link href="/regio/tielt">Tielt</Link></li>
               <li><Link href="/regio/brugge">Brugge</Link></li>

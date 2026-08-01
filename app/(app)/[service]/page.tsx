@@ -3,11 +3,12 @@ import { getPayload } from 'payload'
 import configPromise from '@payload-config'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
-import { ArrowRight, MapPin, CheckCircle2, Phone } from 'lucide-react'
+import { ArrowRight, MapPin, Phone } from 'lucide-react'
 import FadeUp from '@/components/animations/FadeUp'
 import StaggerGroup from '@/components/animations/StaggerGroup'
 import Breadcrumbs from '@/components/seo/Breadcrumbs'
-import { SITE_URL, breadcrumbJsonLd, jsonLdScript } from '@/lib/seo/jsonLd'
+import ServiceIcon from '@/components/seo/ServiceIcon'
+import { SITE_URL, breadcrumbJsonLd, jsonLdScript, serviceHubJsonLd } from '@/lib/seo/jsonLd'
 import '@/styles/Seo.css'
 
 interface PageProps {
@@ -42,7 +43,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const svc = await loadService(service)
     if (!svc) return { title: 'Pagina niet gevonden' }
     const url = `${SITE_URL}/${service}`
-    const title = `${svc.name} in heel Vlaanderen | Devriese Software`
+    // Titels boven ~62 tekens worden in Google afgekapt; val dan terug op het
+    // kortere label van de dienst.
+    const longTitle = `${svc.name} in heel Vlaanderen | Devriese Software`
+    const title =
+        longTitle.length > 62
+            ? `${svc.shortLabel} in heel Vlaanderen | Devriese Software`
+            : longTitle
     const ogImage = `/api/og?service=${encodeURIComponent(svc.shortLabel || svc.name)}`
     return {
         title,
@@ -100,10 +107,16 @@ export default async function ServiceHub({ params }: PageProps) {
         { name: 'Home', url: SITE_URL },
         { name: svc.shortLabel, url },
     ])
+    const serviceLd = serviceHubJsonLd({
+        serviceName: svc.name,
+        description: svc.longDescription || svc.shortDescription,
+        url,
+    })
 
     return (
         <div className="seo">
             <script type="application/ld+json" dangerouslySetInnerHTML={jsonLdScript(crumbsLd)} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={jsonLdScript(serviceLd)} />
 
             {/* Hero */}
             <section className="seo__hero">
@@ -155,7 +168,7 @@ export default async function ServiceHub({ params }: PageProps) {
                             {svc.features.map((f: any, i: number) => (
                                 <div key={i} className="seo__card seo__card--beige">
                                     <span className="seo__card-icon">
-                                        <CheckCircle2 size={26} />
+                                        <ServiceIcon name={f.icon} />
                                     </span>
                                     <h3 className="seo__card-title">{f.title}</h3>
                                     <p className="seo__card-desc">{f.description}</p>

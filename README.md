@@ -106,6 +106,43 @@ npm start
 
 ---
 
+## 🔎 SEO & Search Console
+
+### Diensten toevoegen of wijzigen
+Alle diensten staan in **één bron**: `scripts/data/services.ts`.
+Voeg je daar een dienst toe, dan volgen automatisch:
+- de hub-pagina `/[slug]`
+- 30 lokale pagina's `/[slug]/[stad]`
+- de sitemap, de footer-links en het `hasOfferCatalog` in de Organization-schema
+
+Voorwaarde: schrijf ook een tekstblok in `scripts/data/content-templates.ts` onder
+dezelfde slug. Zonder dat blok valt de seed terug op de website-teksten.
+
+Daarna: `npm run seed` (lokaal) — in Docker gebeurt dit automatisch bij build én bij elke start.
+
+### Sitemap & robots
+- `app/sitemap.ts` → `/sitemap.xml` (510 URL's). `lastmod` komt uit Payload
+  (`updatedAt`); voor de statische pagina's staat de datum in `CONTENT_UPDATED`
+  bovenaan het bestand — bump die als je de copy aanpast.
+- `app/robots.ts` → `/robots.txt`. **Let op:** dit bestand moet in `app/` staan,
+  niet in een route-group. Er mag ook geen `public/robots.txt` bestaan, die zou
+  het bestand overschrijven.
+
+### Google Search Console / Bing
+Zet de verificatiecode als environment variable, dan komt de meta-tag automatisch
+in de `<head>`:
+
+```bash
+NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION=abc123...
+NEXT_PUBLIC_BING_SITE_VERIFICATION=xyz789...   # optioneel
+```
+
+Na deploy: sitemap opnieuw indienen via Search Console → Sitemaps → `sitemap.xml`.
+Gebruik daarna "URL-inspectie → Indexering aanvragen" voor de nieuwe hubs
+(`/digitalisering`, `/procesautomatisering`, `/cybersecurity`, `/webhosting`, `/regio`).
+
+---
+
 ## 📞 Contact
 
 **Wout Devriese**
